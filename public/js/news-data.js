@@ -1,5 +1,59 @@
 window.NEWSFLOW_NEWS = [
   {
+    "title": "Apple’s former retail chief says he had to rethink how Harvard Business School taught him to manage people",
+    "url": "https://www.businessinsider.com/ex-apple-retail-chief-had-rethink-harvard-mba-taught-him-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "A top DeepMind safety officer explains how the lab uses AI to scrutinize agents",
+    "url": "https://www.businessinsider.com/how-google-deepmind-uses-ai-scrutinize-agents-safety-trust-monitor-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "Anthropic broke down how much device data it collected in its controversial test",
+    "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "US strikes in Cuba targeted crude-looking, seemingly cheap weapons",
+    "url": "https://www.businessinsider.com/us-strikes-cuba-targeted-crude-looking-seemingly-cheap-weapons-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "US military aircraft attack Cuba drone facility with precision bombs",
+    "url": "https://www.businessinsider.com/us-military-aircraft-attack-cuba-drone-facility-with-precision-bombs-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "Satellite images show damage at the Cuba drone facility hit by US strikes",
+    "url": "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "Photos show airport disruptions as a powerful nor'easter causes flight delays and cancellations across the US",
+    "url": "https://www.businessinsider.com/photos-show-northeast-airport-flight-cancels-delays-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "Read Travis Kalanick's proposed AI Bill of Rights that's 'designed to protect us against the major AI labs'",
+    "url": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
+    "title": "These winter boots held up on snowy walks and hikes in my Colorado mountain town",
+    "url": "https://www.businessinsider.com/guides/style/best-winter-boots-for-women",
+    "type": "Business",
+    "source": "Business Insider"
+  },
+  {
     "title": "OpenAI employees are being invited to watch a roasting of their boss",
     "url": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
     "type": "Business",
@@ -246,60 +300,6 @@ window.NEWSFLOW_NEWS = [
     "source": "Business Insider"
   },
   {
-    "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
-    "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-    "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
-    "url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'",
-    "url": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "I'm a dad of 8 kids, ages 8 to 27. Raising a large family requires a lot of negotiation.",
-    "url": "https://www.businessinsider.com/large-family-eight-kids-thrift-shopping-parenting-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-    "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "The happiest part of my marriage takes just 20 minutes a day and involves a martini and no phones",
-    "url": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "The best After Christmas sales to spend your gift cards on",
-    "url": "https://www.businessinsider.com/guides/deals/after-christmas-sales-2026",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
-    "title": "I tried hash browns from McDonald's, Chick-fil-A, and Taco Bell. There was a clear winner.",
-    "url": "https://www.businessinsider.com/best-hash-browns-fast-food-chain-comparison-clear-winner-2026-12",
-    "type": "Business",
-    "source": "Business Insider"
-  },
-  {
     "title": "7 things to know before the bell",
     "url": "http://money.cnn.com/2018/10/04/investing/premarket-stocks-trading/index.html?section=money_topstories",
     "type": "Business",
@@ -420,6 +420,102 @@ window.NEWSFLOW_NEWS = [
     "source": "CNN Money"
   },
   {
+    "title": "From Data Centers To Cuba, The NGO Astroturf Machine Pivots Hard",
+    "url": "https://www.zerohedge.com/political/first-anti-data-center-protests-now-china-linked-ngos-issue-emergency-mobilization",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
+    "url": "https://www.zerohedge.com/personal-finance/new-zealand-joins-canada-telling-citizens-hoard-cash-uk-pm-asks-what-happens-if",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Putin Expresses Rare Regret After 'Unintentional' Russian Missile Breach Over Finland",
+    "url": "https://www.zerohedge.com/markets/putin-expresses-rare-regret-after-unintentional-russian-missile-breach-over-finland",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "\"I Am Not Putting Up With This Any More\": Pro-Life Professor Takes Her University To Court",
+    "url": "https://www.zerohedge.com/political/i-am-not-putting-any-more-pro-life-professor-takes-her-university-court",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "What Are Cuba's Actual Military Capabilities Should The US Invade?",
+    "url": "https://www.zerohedge.com/geopolitical/what-are-cubas-actual-military-capabilities-should-us-invade",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War",
+    "url": "https://www.zerohedge.com/geopolitical/unemployment-22-debt-17-gdp-russias-collapse-never-came-and-now-its-cashing-iran-war",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "NIH Head Warns Of \"Avalanche\" Of Potential Research Fraud As AI Combs Harvard Dataverse & Nature",
+    "url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Social Security Numbers And Phone Numbers: What A Former CIBC Employee Allegedly Leaked Online",
+    "url": "https://www.zerohedge.com/personal-finance/social-security-numbers-and-phone-numbers-what-former-cibc-employee-allegedly",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "\"I'm Sarah\": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine",
+    "url": "https://www.zerohedge.com/ai/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-machine",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Funding Fury: Taxpayers Unwittingly Sent $452M To Groups That Praised Terrorists",
+    "url": "https://www.zerohedge.com/political/funding-fury-taxpayers-unwittingly-sent-452m-groups-praised-terrorists",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Taxed And Boosted: Starting Friday, California's Unhinged New Law Could Put Your 15-Year-Old In A Literal Booster Seat",
+    "url": "https://www.zerohedge.com/political/taxed-and-boosted-starting-friday-californias-unhinged-new-law-could-put-your-15-year-old",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Suicide Drops Off The Top 10 Death List While Flu Breaks In, As US Life Expectancy Hits Record",
+    "url": "https://www.zerohedge.com/medical/suicide-drops-top-10-death-list-while-flu-breaks-us-life-expectancy-hits-record",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "NASA Chief Cites 'Unsettling Things' In Space, Doesn't Say What They Are",
+    "url": "https://www.zerohedge.com/military/nasa-chief-cites-unsettling-things-space-doesnt-say-what-they-are",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Mamdani's 'Homie Hookup' Just Exploded To $60 Million",
+    "url": "https://www.zerohedge.com/political/mamdanis-homie-hookup-just-exploded-60-million",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Pass It To Find Out What's In It, Again? Doctor Warns Of Hidden Surprises In Bernie's Medicare For All",
+    "url": "https://www.zerohedge.com/political/pass-it-find-out-whats-it-again-doctor-warns-hidden-surprises-bernies-medicare-all",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "Japanese Politician Kana Shindo Sparks Debate After Posing In Bra To Attract Voters",
+    "url": "https://www.zerohedge.com/markets/japanese-politician-kana-shindo-sparks-debate-after-posing-bra-attract-voters",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
     "title": "Kunstler: Democrats Promise To Remake The Country, But The DNI Report May Get There First",
     "url": "https://www.zerohedge.com/political/kunstler-democrats-promise-remake-country-dni-report-may-get-there-first",
     "type": "Business",
@@ -428,6 +524,12 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives",
     "url": "https://www.zerohedge.com/crypto/trump-era-crypto-rules-face-democrat-reckoning-2027-arrives",
+    "type": "Business",
+    "source": "Zero Hedge"
+  },
+  {
+    "title": "\"Actual Spyware\"? Anthropic Busted Hiding Secret Scanner Inside Claude",
+    "url": "https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught",
     "type": "Business",
     "source": "Zero Hedge"
   },
@@ -464,108 +566,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "How To Love The New Harry Potter Series If You're A Leftist",
     "url": "https://www.zerohedge.com/political/how-love-new-harry-potter-series-if-youre-leftist",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Social Media Wars: Cuban President Vows \"Right To Defend Nation\" On X As Trump Touts \"Very Popular\" Strikes On Truth Social",
-    "url": "https://www.zerohedge.com/geopolitical/beijing-slams-naked-imperial-ambition-cuban-americans-cheer-us-stealth-jets-pound",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "The Supreme Court Handed Trump The Biggest Power Shift In Nearly A Century... But Drew Hard Lines On Lisa Cook And Birthright",
-    "url": "https://www.zerohedge.com/political/supreme-court-handed-trump-biggest-power-shift-nearly-century-drew-hard-lines-lisa-cook",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Lackluster 5Y Auction Tails For The 14th Consecutive Month",
-    "url": "https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "No Deal In Sight: Iran Rejects 'Meaningless' US Outreach As Trump Concedes War Was 'Unpopular'",
-    "url": "https://www.zerohedge.com/geopolitical/no-deal-sight-iran-rejects-meaningless-us-outreach-trump-concedes-war-was-unpopular",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "VA Democrats Are About To Pass A Law That Would Allow Criminals To Live In Your Apartment Complex",
-    "url": "https://www.zerohedge.com/political/virginia-landlords-couldnt-ask-about-criminal-convictions-under-new-democrat-bill",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "\"Even A Small Sale Would Come As A Shock\": Why Washington's Bitcoin Hoard Haunts Traders",
-    "url": "https://www.zerohedge.com/crypto/even-small-sale-would-come-shock-why-washingtons-bitcoin-hoard-haunts-traders",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "NYC School Told Mom Her Daughter's Accused Sexual Abuser Was Coming Back... As Principal: Lawsuit",
-    "url": "https://www.zerohedge.com/political/nyc-school-told-mom-her-daughters-accused-sexual-abuser-was-coming-back-principal-lawsuit",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Judge-Shopping Brawl Erupts Over Trump's Lincoln Memorial Promenade",
-    "url": "https://www.zerohedge.com/political/judge-shopping-brawl-erupts-over-trumps-lincoln-memorial-promenade",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Tailing, Subpar 2Y Auction Prices At Highest Yield Since May 2024",
-    "url": "https://www.zerohedge.com/markets/tailing-subpar-2y-auction-prices-highest-yield-may-2024",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Young Workers Had Already Lost Most Of Their Ground Before ChatGPT Arrived",
-    "url": "https://www.zerohedge.com/economics/young-workers-had-already-lost-most-their-ground-chatgpt-arrived",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Sam Altman Said \"No Bunker's Going To Help Anyone\" - And Yet, He Went Full 'Fallout' With Off-Grid Ranch",
-    "url": "https://www.zerohedge.com/markets/sam-altman-said-no-bunkers-going-help-anyone-and-yet-he-went-full-fallout-grid-ranch",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
-    "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Turley Exposes House Democrats' Backdoor Plan To Kill Citizens United: A 100% Tax",
-    "url": "https://www.zerohedge.com/political/turley-exposes-house-democrats-backdoor-plan-kill-citizens-united-100-tax",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "\"Here Comes The Chinese Chip Flood\": Pentagon Takes Chinese Memory Giant CXMT Off Its Military Blacklist",
-    "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Bitcoin Mining Difficulty Is About To Do Something It Has Never Done Before",
-    "url": "https://www.zerohedge.com/crypto/bitcoin-mining-difficulty-about-do-something-it-has-never-done",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "\"Actual Spyware\"? Anthropic Busted Hiding Secret Scanner Inside Claude",
-    "url": "https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught",
-    "type": "Business",
-    "source": "Zero Hedge"
-  },
-  {
-    "title": "Korybko: Trump Attacked Cuba For Five Reasons, And Iran Is One Of Them",
-    "url": "https://www.zerohedge.com/geopolitical/korybko-trump-attacked-cuba-five-reasons-and-iran-one-them",
     "type": "Business",
     "source": "Zero Hedge"
   },
@@ -678,6 +678,24 @@ window.NEWSFLOW_NEWS = [
     "source": "Solidot"
   },
   {
+    "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+    "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+    "type": "IT新闻",
+    "source": "爱范儿 · Beats of Bits"
+  },
+  {
+    "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+    "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+    "type": "IT新闻",
+    "source": "爱范儿 · Beats of Bits"
+  },
+  {
+    "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+    "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+    "type": "IT新闻",
+    "source": "爱范儿 · Beats of Bits"
+  },
+  {
     "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
     "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
     "type": "IT新闻",
@@ -780,22 +798,82 @@ window.NEWSFLOW_NEWS = [
     "source": "爱范儿 · Beats of Bits"
   },
   {
-    "title": "史上最强宾利来了！全新 Supersports 发布，正经 V8「大后超」",
-    "url": "https://www.ifanr.com/1704783?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "大模型进入“小步快跑”时代",
+    "url": "https://www.tmtpost.com/8255098.html",
     "type": "IT新闻",
-    "source": "爱范儿 · Beats of Bits"
+    "source": "钛媒体：创新挖掘者"
   },
   {
-    "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
-    "url": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "这一年，AI办公里的钱、人和时间",
+    "url": "https://www.tmtpost.com/8256163.html",
     "type": "IT新闻",
-    "source": "爱范儿 · Beats of Bits"
+    "source": "钛媒体：创新挖掘者"
   },
   {
-    "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
-    "url": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "开了一场选题会，够三个AI干多少活？",
+    "url": "https://www.tmtpost.com/8256102.html",
     "type": "IT新闻",
-    "source": "爱范儿 · Beats of Bits"
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "安芯网盾姜向前：AI安全时代，一根火柴就可能点燃一栋大楼",
+    "url": "https://www.tmtpost.com/8255946.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "OpenAI连发8篇论文，剑指世界七大数学难题之一",
+    "url": "https://www.tmtpost.com/8256147.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "盘点丨2026年，谁的IPO梦碎了？",
+    "url": "https://www.tmtpost.com/8256023.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "当所有人穿同一件黑羽绒服：冬季穿搭的\"去统一化\"实验",
+    "url": "https://www.tmtpost.com/8256028.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "从四轮到两轮，这届打工人不再困在通勤里",
+    "url": "https://www.tmtpost.com/8255604.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "汽车代工，困在第一代",
+    "url": "https://www.tmtpost.com/8255850.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确",
+    "url": "https://www.tmtpost.com/8255957.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "2026年，国产大模型企业的“大结果”",
+    "url": "https://www.tmtpost.com/8255748.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "Edge AI Daily 早报（12月29日）",
+    "url": "https://www.tmtpost.com/8255865.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
+  },
+  {
+    "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+    "url": "https://www.tmtpost.com/8255807.html",
+    "type": "IT新闻",
+    "source": "钛媒体：创新挖掘者"
   },
   {
     "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
@@ -816,394 +894,10 @@ window.NEWSFLOW_NEWS = [
     "source": "钛媒体：创新挖掘者"
   },
   {
-    "title": "有线耳机，“文艺复兴”？",
-    "url": "https://www.tmtpost.com/8254806.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "2027年，泡泡玛特们出海的第四道坎",
-    "url": "https://www.tmtpost.com/8254893.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "股价跌去七成后，中创新航等来了小米",
-    "url": "https://www.tmtpost.com/8254880.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "自免TCE风声鹤唳",
-    "url": "https://www.tmtpost.com/8254883.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "知识付费这门生意，快把傻子用完了",
-    "url": "https://www.tmtpost.com/8254838.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
-    "url": "https://www.tmtpost.com/8254939.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "印度拿240亿美元买船，想换日韩一座船厂",
-    "url": "https://www.tmtpost.com/8254994.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "谁在卖造人形机器人的机器？",
-    "url": "https://www.tmtpost.com/8255029.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
-    "url": "https://www.tmtpost.com/8255344.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "年轻人的甜品自由，靠奶茶店实现？",
-    "url": "https://www.tmtpost.com/8255021.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "33+冲刺，12+离场：美妆上市的AB面",
-    "url": "https://www.tmtpost.com/8255038.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "中信证券、国泰海通、中金公司2026大对决：揭开券商一哥终极悬念",
-    "url": "https://www.tmtpost.com/8255411.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "合资车企的出海时代，又开始了",
-    "url": "https://www.tmtpost.com/8253795.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "扬州最大A股IPO来了",
-    "url": "https://www.tmtpost.com/8255063.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？",
-    "url": "https://www.tmtpost.com/8255175.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？",
-    "url": "https://www.tmtpost.com/8255428.html",
-    "type": "IT新闻",
-    "source": "钛媒体：创新挖掘者"
-  },
-  {
-    "title": "“Boy Meets World” Star Danielle Fishel Has Revealed That She Has Breast Cancer",
-    "url": "https://www.buzzfeednews.com/article/stephaniesoteriou/boy-meets-world-danielle-fishel-breast-cancer",
+    "title": "Milliways: The Restaurant At The End Of The Universe",
+    "url": "https://www.metafilter.com/215692/Milliways-The-Restaurant-At-The-End-Of-The-Universe",
     "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Just 36 Products You'll Kick Yourself For Not Buying Sooner",
-    "url": "https://www.buzzfeed.com/danielboan/products-wish-you-bought-sooner",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Appreciate Things That Simply Get The Job Done, You'll Want These 30 Walmart Products",
-    "url": "https://www.buzzfeed.com/ashleyschumacher/if-you-appreciate-things-that-simply-get-the-job-done-youll",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "These Are The 38 Products That’ll *Actually* Make A Difference In Your Daily Routine",
-    "url": "https://www.buzzfeed.com/courtney_lynch/daily-routine-products",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "\"THAT PREVIEW WENT TO MY WHOLE FAMILY\": 101 HILARIOUSLY Awful Fails From 2026 That Made Me Laugh So Hard I'm Actually Starting To Think My Year Was Pretty Good In Comparison",
-    "url": "https://www.buzzfeed.com/kelley_greene/best-internet-fails-from-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "41 Body Care Products That Will Help Fast When Any Kind Of Uncomfy, Icky, Or Annoying Thing Is Happening To You",
-    "url": "https://www.buzzfeed.com/emmalord9/body-care-products-annoying-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "44 Gifts To Get Yourself Post-Holidays That Probably Just Weren’t On Santa’s Radar",
-    "url": "https://www.buzzfeed.com/bekoconnell/post-holiday-gifts-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "38 Shoes From Amazon Our Readers Loved In 2026",
-    "url": "https://www.buzzfeed.com/lesleychen/shoes-from-amazon-our-readers-loved-in-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "44 Small Purchases That Seem Minor But Will Actually Solve Serious Problems In Your Home",
-    "url": "https://www.buzzfeed.com/elizabethlilly/small-purchases-solve-big-annoyinghome-problems",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "No Handyman Needed: Take On These 49 Home Upgrades Yourself",
-    "url": "https://www.buzzfeed.com/elizabethlilly/diy-home-upgrades-without-handyman-december-2026-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "22 Interesting Snacks And Treats You Can Score On Amazon",
-    "url": "https://www.buzzfeed.com/bekoconnell/interesting-snacks-treats-dec-2026-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Since Winter Travel Is Sooooooooooooooooooooooooooooooo Underrated, Plan A Snow Day And I'll Pair You To Your Perfect Destination",
-    "url": "https://www.buzzfeed.com/jbennett300/plan-your-perfect-snow-day-and-get-a-winter-vacation-destina",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "42 Beauty Products So Reliable You’ll Stick With Them For Life",
-    "url": "https://www.buzzfeed.com/emmalord9/beauty-products-so-reliable-life-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "25 Dresses From Amazon That’ll Simplify The Process Of Getting Dressed This Winter",
-    "url": "https://www.buzzfeed.com/isabellasarlija/dresses-from-amazon-thatll-make-winter-dressing-easy-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Get 22/35 On This General Knowledge Quiz, You’ve Kept Your Mind Sharp",
-    "url": "https://www.buzzfeed.com/audreyworboys/general-knowledge-trivia-quiz-158",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Here Are The 60 Most Wholesome Tweets Of 2026",
-    "url": "https://www.buzzfeed.com/scarymouse/most-wholesome-tweets-of-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If Being An Adult Has You Feeling Worn Out, Let These 37 Products Help",
-    "url": "https://www.buzzfeed.com/negestikaudo/if-being-an-adult-has-you-feeling-worn-out-let-these-an",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If We Truly Have A Hive Mind, I Bet We'll Pick The Same Top Movie Releases For Every Month Of 2026",
-    "url": "https://www.buzzfeed.com/jbennett300/what-were-your-favorite-movies-in-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "13 Facts About Animals In Movies That Made My Jaw Drop",
-    "url": "https://www.buzzfeed.com/hanifahrahman/animal-actors-fs",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "BuzzFeed's Shopping Newsletter Has All The Products And Deals You Need!",
-    "url": "https://www.buzzfeed.com/adamdavis/find-the-best-products-and-deals-with-buzzfeeds-shopping",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "\"It Was Heartbreakingly Awful\" – 18 Movies That Disappointed People When They Came Out",
-    "url": "https://www.buzzfeed.com/bendzialdowski/disappointing-films-that-people-were-excited-for",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Who do you think is the best superhero and why?",
-    "url": "https://www.buzzfeed.com/bestchipmunk301/best-superhero-community-dq",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Think Great Skincare Requires A Luxury Budget, Let These 27 Walmart Products Change Your Mind",
-    "url": "https://www.buzzfeed.com/alexaericksongage/if-you-think-great-skincare-requires-a-luxury-budget-walmart",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "We Know Exactly How You'll Spend 2027 By Your New Year's Eve Plans",
-    "url": "https://www.buzzfeed.com/sjaynemoore/plan-your-new-years-eve-and-ill-predict-how-youll-spend-the-",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "41 Little Things To Make An Average Day Feel Slightly Less Beige",
-    "url": "https://www.buzzfeed.com/moumita_roy/little-things-to-make-an-average-day-feel-slightly-less",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Older Adults — Tell Us About The Habits Or Trends You Tried That Have Actually Made You Feel A LOT Younger",
-    "url": "https://www.buzzfeed.com/bellaarnold/older-adults-life-hacks",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Michael Caine, Dolly Parton, Patrick Stewart, And 15 Other Celebrity Deaths In 2026 That People Still Haven't Fully Processed",
-    "url": "https://www.buzzfeed.com/alanna_marshall/most-shocking-celebrity-deaths-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Keep Your Home Warm Without Spiking Your Bill, Thanks To These 27 Energy-Saving Products",
-    "url": "https://www.buzzfeed.com/courtneylynneh/keep-your-home-warm-without-spiking-your-bill-thanks-to",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Have Big Boobs, Start Off The New Year Right With These 28 Bras Reviewers Swear Are Actually Comfortable",
-    "url": "https://www.buzzfeed.com/negestikaudo/bras-for-big-boobs-reviewers-swear-are-comfortable",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "People Are Sharing The Most Outrageous Things Doctors Have Said To Them In 2026, And Some Of These Are So Bad That They're Literally Making My Eye Twitch",
-    "url": "https://www.buzzfeed.com/remytepner/diabolical-things-doctors-told-patients",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "49 Things That’ll Help You Reach Peak Organization In 2027",
-    "url": "https://www.buzzfeed.com/elizabethlilly/reach-peak-organization-items-2027",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "What are your New Year's resolutions?",
-    "url": "https://www.buzzfeed.com/discuss/new-years-resolutions-dq",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Can You Guess The Word I’m Thinking Of?",
-    "url": "https://www.buzzfeed.com/harrisonberger/keywords-spelling-game-4",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "27 Things From Ikea You’ll Want To Buy For Your Home Immediately",
-    "url": "https://www.buzzfeed.com/kalihatcher/things-from-ikea-youll-want-to-buy-for-your-home-immediately",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Answer These Coffee-Related Questions, And We'll Reveal The First Letter Of Your Soulmate's Name",
-    "url": "https://www.buzzfeed.com/sharplion4842/choose-a-coffee-and-well-reveal-the-first-letter-of-your-sou",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Can We All Agree On The Best Movies From Every Decade?",
-    "url": "https://www.buzzfeed.com/morganmcfadden/movie-decade-poll-quiz",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "What Farm Animal Are You In Another Life?",
-    "url": "https://www.buzzfeed.com/shelbo998/what-farm-animal-are-you-in-another-life",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "People Are Seriously Emotional After Macaulay Culkin Revealed The Poignant Real Reason Behind His Viral Emmys Tribute To Catherine O’Hara",
-    "url": "https://www.buzzfeed.com/leylamohammed/macaulay-culkin-catherine-ohara-emmys-tribute",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "\"They Never Caught On\": Parents Are Sharing Which \"Questionable\" Parenting Hacks Work Like A Charm, And I Didn't Realize How Much Parents Lie, Lie, Lie, Lie, Lie",
-    "url": "https://www.buzzfeed.com/jake_farrington/unusual-parenting-tips-reddit",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "18 Teachers Are Openly Discussing How Helpless Their Students Have Become In The Classroom, And Ohhhh, This Is Worse Than I Thought",
-    "url": "https://www.buzzfeed.com/scarymouse/teachers-exposing-helpless-students",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Can't Score 80% Or Higher On This Movie Trivia Quiz, I'm Revoking Your AMC Stubs Membership",
-    "url": "https://www.buzzfeed.com/kristenharris1/popular-recent-movie-releases-trivia-quiz-fs",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "We Asked A Psychic To Look Into 2027, And Her Predictions Might Surprise You",
-    "url": "https://www.buzzfeed.com/beccamonaghan/psychic-predictions-celebrities-2027",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Excuse Me, But I Think You'd Like To Know These 30 Pricey Products Have Inexpensive Doppelgangers",
-    "url": "https://www.buzzfeed.com/jessicahall2/inexpensive-doppelgangers",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Design Your Perfect Snow Day And I'll Give You A Cozy Game To Play",
-    "url": "https://www.buzzfeed.com/milliemoo1233/design-your-perfect-snow-day-and-ill-give-you-a-cozy-game-to",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You Can Say Yes To At Least 8 Of These 18 \"Signs,\" You Are Probably Aggressively Average-Looking (And That's Totally Fine)",
-    "url": "https://www.buzzfeed.com/andyneuenschwander/are-you-aggressively-average-looking",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "If You’re Planning On Being An Anti-Social Hermit Until Next Summer, You’ll Want These 29 Homebody Essentials",
-    "url": "https://www.buzzfeed.com/amberusher/if-youre-planning-on-being-an-anti-social-hermit-until-next",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "26 Surreal Political Pictures From 2026 That I Genuinely Cannot Believe Are Real",
-    "url": "https://www.buzzfeed.com/jamieko/political-pictures-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "Are You A Classic Black Coffee, An Extra-Sweet Frappuccino, An Oat Milk Latte, Or A Double Espresso?",
-    "url": "https://www.buzzfeed.com/janedoe_2010/what-coffee-order-are-you",
-    "type": "Internet",
-    "source": "BuzzFeed"
-  },
-  {
-    "title": "101 Shockingly Dumb Posts That Made Me Go \"Yep, That's Americans For You\"",
-    "url": "https://www.buzzfeed.com/hannahmarder/dumbest-things-americans-posted-online-2026",
-    "type": "Internet",
-    "source": "BuzzFeed"
+    "source": "MetaFilter"
   },
   {
     "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
@@ -1256,36 +950,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "enchanté",
     "url": "https://www.metafilter.com/215683/enchant",
-    "type": "Internet",
-    "source": "MetaFilter"
-  },
-  {
-    "title": "Minnesota Rapid Response: Love Is The Only Way",
-    "url": "https://www.metafilter.com/215682/Minnesota-Rapid-Response-Love-Is-The-Only-Way",
-    "type": "Internet",
-    "source": "MetaFilter"
-  },
-  {
-    "title": "A Spark in the Dark: United State of Pop 2026",
-    "url": "https://www.metafilter.com/215681/A-Spark-in-the-Dark-United-State-of-Pop-2026",
-    "type": "Internet",
-    "source": "MetaFilter"
-  },
-  {
-    "title": "Symbol on scrubs help patients communicate symptoms and needs",
-    "url": "https://www.metafilter.com/215680/Symbol-on-scrubs-help-patients-communicate-symptoms-and-needs",
-    "type": "Internet",
-    "source": "MetaFilter"
-  },
-  {
-    "title": "It's the mostwonderful timeof the rear",
-    "url": "https://www.metafilter.com/215679/Its-the-mostwonderful-timeof-the-rear",
-    "type": "Internet",
-    "source": "MetaFilter"
-  },
-  {
-    "title": "The end of the beginning of the Soviet War in Afghanistan",
-    "url": "https://www.metafilter.com/215678/The-end-of-the-beginning-of-the-Soviet-War-in-Afghanistan",
     "type": "Internet",
     "source": "MetaFilter"
   },
@@ -1498,6 +1162,12 @@ window.NEWSFLOW_NEWS = [
     "url": "https://longreads.com/2026/12/16/best-of-2026-number-one-story-picks/",
     "type": "Long Reads",
     "source": "Longreads"
+  },
+  {
+    "title": "Members of Congress Infuriated After Rubio’s Cuba Briefing",
+    "url": "https://newrepublic.com/post/219400/members-congress-democrats-infuriated-rubio-cuba-briefing",
+    "type": "Long Reads",
+    "source": "New Republic"
   },
   {
     "title": "Trump Hints at Bizarre New Legal Case Against Venezuela’s Maduro",
@@ -2094,10 +1764,16 @@ window.NEWSFLOW_NEWS = [
     "source": "New Republic"
   },
   {
-    "title": "Congress’s Override Vote Just Might Be the Dawn of a New Era",
-    "url": "https://newrepublic.com/post/219227/congress-override-veto-trump-new-era",
+    "title": "The Day After Trump’s Attack in Cuba",
+    "url": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba",
     "type": "Long Reads",
-    "source": "New Republic"
+    "source": "The New Yorker"
+  },
+  {
+    "title": "On the Ground in Havana",
+    "url": "https://www.newyorker.com/culture/photo-booth/on-the-ground-in-havana",
+    "type": "Long Reads",
+    "source": "The New Yorker"
   },
   {
     "title": "The Year in Not Knowing",
@@ -2268,8 +1944,8 @@ window.NEWSFLOW_NEWS = [
     "source": "The New Yorker"
   },
   {
-    "title": "New Dance, from TikTok to Primordial, at Lincoln Center",
-    "url": "https://www.newyorker.com/culture/goings-on/new-dance-from-tiktok-to-primordial-at-lincoln-center",
+    "title": "LeBron James’s Race Against Time",
+    "url": "https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-time",
     "type": "Long Reads",
     "source": "The New Yorker"
   },
@@ -2280,8 +1956,14 @@ window.NEWSFLOW_NEWS = [
     "source": "The New Yorker"
   },
   {
-    "title": "LeBron James’s Race Against Time",
-    "url": "https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-time",
+    "title": "New Dance, from TikTok to Primordial, at Lincoln Center",
+    "url": "https://www.newyorker.com/culture/goings-on/new-dance-from-tiktok-to-primordial-at-lincoln-center",
+    "type": "Long Reads",
+    "source": "The New Yorker"
+  },
+  {
+    "title": "Jean Cocteau, Cinema’s Greatest Polymath",
+    "url": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath",
     "type": "Long Reads",
     "source": "The New Yorker"
   },
@@ -2300,12 +1982,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "Daily Cartoon: Thursday, December 24th",
     "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
-    "type": "Long Reads",
-    "source": "The New Yorker"
-  },
-  {
-    "title": "Jean Cocteau, Cinema’s Greatest Polymath",
-    "url": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath",
     "type": "Long Reads",
     "source": "The New Yorker"
   },
@@ -2370,18 +2046,6 @@ window.NEWSFLOW_NEWS = [
     "source": "The New Yorker"
   },
   {
-    "title": "Daily Cartoon: Wednesday, December 23rd",
-    "url": "https://www.newyorker.com/cartoons/daily-cartoon/wednesday-december-23rd-help-me-clarence",
-    "type": "Long Reads",
-    "source": "The New Yorker"
-  },
-  {
-    "title": "When the Grateful Dead Found Transcendence",
-    "url": "https://www.newyorker.com/books/under-review/when-the-grateful-dead-found-transcendence",
-    "type": "Long Reads",
-    "source": "The New Yorker"
-  },
-  {
     "title": "Elizabeth Metzger Reads Jean Valentine",
     "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
     "type": "Long Reads",
@@ -2394,14 +2058,74 @@ window.NEWSFLOW_NEWS = [
     "source": "The New Yorker"
   },
   {
-    "title": "Justin Timberlake Can’t Stop Talking About His Controversies",
-    "url": "https://www.newyorker.com/culture/on-television/justin-timberlake-cant-stop-talking-about-his-controversies",
+    "title": "Daily Cartoon: Wednesday, December 23rd",
+    "url": "https://www.newyorker.com/cartoons/daily-cartoon/wednesday-december-23rd-help-me-clarence",
     "type": "Long Reads",
     "source": "The New Yorker"
   },
   {
     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Special educational needs reform rollout 'patchy', minister says",
+    "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Sir Tony Robinson to join EastEnders for special appearance",
+    "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "British couple in Iran sign letter appealing for help",
+    "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+    "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
@@ -2424,104 +2148,74 @@ window.NEWSFLOW_NEWS = [
     "source": "BBC News"
   },
   {
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
     "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
     "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Putin admits Russian cruise missile entered Finnish airspace",
-    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Sir Tony Robinson to join EastEnders for special appearance",
-    "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+    "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+    "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+    "title": "How Canada is turning its cultural hits into a soft power play",
+    "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "title": "I travelled six hours a day to watch my husband die",
+    "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-    "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+    "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
+    "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "'Fireball' meteor shower to end the year and start 2027",
-    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+    "title": "Hibs hit with double stand closure over pyro displays",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Brilliant Bedingham leaves England needing history",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+    "title": "Man accused of teen's murder appears in court",
+    "url": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?",
-    "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+    "title": "1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "The athlete who made history 11 seconds too late",
-    "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
+    "title": "Former fetish club site could reopen as church",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "I was love-bombed and stalked on Snapchat",
-    "url": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "Colder air to return to UK this week with chances for snow",
-    "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-    "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "British couple in Iran sign letter appealing for help",
-    "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "Horner in the running to be Ferrari team boss",
-    "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-    "type": "News",
-    "source": "BBC News"
-  },
-  {
-    "title": "Japan executes man who stabbed 19 people in a care home",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "title": "Jake Paul considering retirement after knockout defeat on Christmas Eve",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
@@ -2544,14 +2238,20 @@ window.NEWSFLOW_NEWS = [
     "source": "BBC News"
   },
   {
-    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+    "title": "Second seed Van Veen out after superb Gurney comeback",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
   {
-    "title": "Humphries shakes off slow start but Self, 17, bows out",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+    "title": "Horner in the running to be Ferrari team boss",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "BBC News"
+  },
+  {
+    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
   },
@@ -2566,6 +2266,72 @@ window.NEWSFLOW_NEWS = [
     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "BBC News"
+  },
+  {
+    "title": "数十个新 Polymarket 账户押中美国袭击古巴的时机",
+    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "廉价塑料掌机上的老式电脑角色扮演游戏",
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "移除 Claude 的欺诈防范测试",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "汽车轮胎中的化学物质可能扰乱人体脑细胞并促进痴呆症发展",
+    "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "时隔38年，莫里斯蠕虫原始源代码重见天日",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "监管机构将与 Six Flags 过山车相关的脑损伤归咎于乘客",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "古巴遭袭前，Polymarket 新账户占 YES 买家的比例增至 32.5%，达到原来的三倍",
+    "url": "https://www.petervijeh.com/projects/cuba-strike",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "大型音乐节上蚊子的叮咬偏好",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014875",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "欺诈——Anthropic 耻辱墙",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "一位 DeepSeek 工程师的内心世界",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "type": "News",
+    "source": "Buzzing"
   },
   {
     "title": "检查 Claude 的木马是否在你的设备上运行",
@@ -2646,68 +2412,110 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "SpaceX 奥德赛：破解 Starlink 用户终端",
-    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "title": "普京就俄罗斯导弹入侵芬兰一事“道歉” - DW.com",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK?oc=5",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "通过任意代码执行在《超级马力欧兄弟》中运行神经网络",
-    "url": "https://echo.ls/smb1-ace/",
+    "title": "为什么特朗普难以在古巴找到一位顺从的新领导人 - The New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "OpenSSH 10.7 发布",
-    "url": "https://www.openssh.org/releasenotes.html",
+    "title": "苏丹-埃塞俄比亚边境紧张局势闭门会议*：蓝色议程 - Security Council Report",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "SomebodyGPT——人类取代AI",
-    "url": "https://somebodygpt.com/",
+    "title": "特朗普强硬对待古巴，公然无视中期选举后的政治现实 - The New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "title": "乌克兰战争简报：普京承认俄罗斯导弹在“非故意事件”中进入芬兰 - The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "NetHack 5.0.1",
-    "url": "https://www.nethack.org/common/index.html",
+    "title": "谢赫·哈西娜回国计划受挫，考验印度在孟加拉国的押注 - BBC",
+    "url": "https://www.bbc.com/news/articles/c68jj8vmkvpko",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "中国护照签发证书中的不安全 RSA 密钥",
-    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "title": "库恩斯要求鲁比奥在1月下旬向国会作证 - Politico",
+    "url": "https://www.politico.com/live-updates/2026/12/28/congress/marco-rubio-congress-testify-senate-01228452",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "科学家发现蜜蜂所需的缺失营养素，可使蜂群数量增加至原来的15倍",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "title": "警方称，枪手在圣诞节袭击莫桑比克一处市场，造成至少8人死亡 - AP News",
+    "url": "https://apnews.com/article/mozambique-attacks-market-northern-mozambique-insurgency-c58be05fefc4eb5910b33f12eee81324",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "加入 Thinking Machines",
-    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "title": "普京告诉芬兰总统，导弹因故障进入芬兰领土 - The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "与 Astra 和 Fable 下棋",
-    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "title": "古巴打击行动敲响警钟，特朗普重提门罗主义令俄罗斯、中国和伊朗提高警惕 - Fox News",
+    "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "主体软件：朝鲜 IT 工作者的日常软件 [视频]",
-    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "title": "普京承认上周有俄罗斯导弹越境进入芬兰，称这是一起“非故意”事件 - AP News",
+    "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "政治地震：塞尔维亚选举获学生支持的教授为总统 - Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069672/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
+    "url": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "日本处决两名死刑犯，其中包括2016年护理院杀人案凶手植松聪和西山正三 - ABC13 Houston",
+    "url": "https://abc13.com/post/japan-executes-2-death-row-inmates-including-2016-care-home-killer-satoshi-uematsu-shozo-nishiyama/20201875/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News",
+    "url": "https://apnews.com/article/japan-education-minister-resignation-corruption-b892af51d179c654eeaf24a058a494f8",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "拉夫罗夫称，莫斯科排除永久停火的可能性，“无论谈判结果如何” - The Kyiv Independent",
+    "url": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "深陷困境的教育部长关芳弘辞职 - The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
     "type": "News",
     "source": "Buzzing"
   },
@@ -2744,114 +2552,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "乌克兰军队与叙利亚反叛武装并肩作战，推翻阿萨德 - Kyiv Post",
     "url": "https://www.kyivpost.com/post/94085",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "特朗普刚刚展现了普京实际上有多么无力 - The i Paper",
-    "url": "https://inews.co.uk/news/world/trump-showed-how-powerless-putin-really-5012673",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "教皇养狗吗？认识一下住在宗座宫的松狮犬 Max - EWTN News",
-    "url": "https://www.ewtnnews.com/vatican/meet-max-the-white-lion-of-the-apostolic-palace",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "俄罗斯总统普京承认导弹侵入芬兰领空，称系技术故障所致 - Reuters",
-    "url": "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "芬兰证实击落了一枚俄罗斯Kh-101巡航导弹 - The Kyiv Independent",
-    "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "特立尼达和多巴哥与加勒比共同体关于古巴的声明保持距离 - Jamaica Gleaner",
-    "url": "https://jamaica-gleaner.com/article/news/20261227/trinidad-tobago-distances-itself-caricom-statement-cuba",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "德国：勒沃库森一栋公寓楼部分坍塌，造成2人死亡、多人失踪 - DW.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXROYlJ2aEdsOFdxVXZzRldmb2RsUnFPRnR5Y0p4MHFsdDNLYjBHVlpES25adlhuWHpTaUY2aFB1aXNjM25teHIwLXNjM01sX2pHMGZJMTMyQlVnMUlGSFNCeHM3ZmoxZG50V2ZOSWE3WlhyaXY5dG1PSTRiSUJ4a3UxRjNHQXd1bXB6YW5Xejl1anZDcU1NYzB0c0ZEamPSAZ8BQVVfeXFMUDlwejlhMGlHdFNMX2szbUZGbVFNczlvLU1TSWNwMnFlZEw5SmZuTFF1WjBuOGVkbS0tdmlHN0o5b0dLOXNGbUdrbk5VY1RPczJYSlJCRE9mUFMtWjhUUGROZnozMjBrM0JMWmxhLXhSWFVzRTNFQ2JwSUNsbW5NTlhwaGh3WUo3dTJkcFdoZzZkTXU2QWtNTUhWXzBWS0U4?oc=5",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "佛罗里达州共和党官员因威胁英国、支持特朗普对古巴发动袭击而被称为“无知” - The Independent",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzR2ZDN5c0QzZWRZU0xrSXBDd2xFQUdQZ2tiZ1V0a2lYdXRORl9fUzhCOElONGY2T1hOcnJRRnpwQTBueUtjb21hRldZblJtaGFzRUpZdzRwd2pqN1pXZ21MVXM2YlZiV0NaNFNhNHRaYlV0SFIyX0gwQndzb181YjZtczI2UnpNazBubVQ4dUV4MldSb2llMWszYTE4b2p5VEY3b2dkTWI0T0pSUU1j?oc=5",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "加沙死亡人数达到令人痛心的新纪录 - Newser",
-    "url": "https://www.newser.com/story/402371/death-toll-in-gaza-hits-a-terrible-new-milestone.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国“强烈谴责”美国袭击古巴，敦促立即停止军事行动 - Reuters",
-    "url": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "斯洛伐克总理菲佐与普京在克里姆林宫非正式会谈中讨论乌克兰和能源供应 - Reuters",
-    "url": "https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "被罢黜的总理谢赫·哈西娜被拒绝入境孟加拉国 - The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "街头抗议导致航空交通中断后，贝鲁特航班将恢复 - BBC",
-    "url": "https://www.bbc.com/news/articles/c6y44ped40gzo",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "日本处决实施该国现代史上最致命袭击的大规模杀人犯 - CBS News",
-    "url": "https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "俄罗斯袭击乌克兰造成4人死亡，并在计划中的停火前引发新一轮停电 - AP News",
-    "url": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "斯洛伐克总理菲佐在莫斯科会见普京时批评欧盟制裁 - Euronews.com",
-    "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "斗兽场“幽灵”洞穴评审重燃关于罗马试图抹去的皇帝的争论 - Fox News",
-    "url": "https://www.foxnews.com/travel/colosseum-ghost-hole-review-reopens-debate-about-emperor-rome-tried-erase",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "以色列抗议者袭击阿拉伯公民，造成恐惧氛围 - The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "“我们不会止步于古巴”：共和党政客警告称，“下一个就是英国海外领土” - Yahoo",
-    "url": "https://www.yahoo.com/news/politics/articles/not-stopping-cuba-republican-politician-125612530.html",
     "type": "News",
     "source": "Buzzing"
   },
@@ -3000,146 +2700,158 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "特朗普为空袭辩护之际，古巴断绝与美国的关系",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/cuba-severs-us-ties-as-trump-defends-airstrike",
+    "title": "拉里猫：英国软实力系于猫咪肩上",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/larry-the-cat-uk-soft-power-rests-on-feline-shoulders",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普对古巴的打击考验美国的主导地位，并使整个西半球分裂",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere",
+    "title": "意大利最富有的家族正面临继承风波",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/italy-s-richest-families-are-facing-a-succession-drama",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴总统否认与美国谈判，警告可能被拖入战争",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuban-president-denies-us-talks-warns-of-being-dragged-into-war",
+    "title": "Lombard Odier敦促客户更加关注水资源损失风险",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/lombard-odier-urges-clients-to-look-closer-at-water-loss-risk",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴遭袭提振避险押注，美元跳涨，新兴市场资产走低",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+    "title": "安瓦尔内阁调整削弱巫统地位，提升砂拉越盟友地位",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/malaysia-s-anwar-offers-zahid-lesser-role-as-sarawak-gains-clout",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "智利有毒水源揭示铜业的环境威胁",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/toxic-water-in-chile-lays-bare-copper-mining-s-ecological-threat",
+    "title": "银行服务中断后，香港金管局对银行隔夜贷款创纪录",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/hkma-overnight-lending-to-banks-hits-record-after-lender-outage",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普称不会否决芯片出口限制，美股下跌",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+    "title": "中国房地产女大亨的税单比她的公司还值钱",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国打击如何改变古巴、国会和中国之间的力量平衡",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-us-strike-shifts-balance-for-cuba-congress-and-china",
+    "title": "澳大利亚极端高温加剧野火和停电风险",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/extreme-heat-in-australia-raises-risk-of-wildfires-power-cuts",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "HBO《哈利·波特》系列创下纪录，吸引4680万观众",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/hbo-says-harry-potter-tv-series-drew-record-47-million-viewers",
+    "title": "战争与利率：回顾2026年规模最大的交易",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-29/war-and-rates-hindsight-s-biggest-trades-in-2026",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "风暴席卷美国东北部，扰乱出行并导致停电",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights",
+    "title": "袭击古巴加剧财政和通胀担忧，美债下跌",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "让糟糕的一年雪上加霜的气候新闻",
-    "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/the-climate-news-that-made-a-bad-year-worse",
+    "title": "科技股推动股市上涨；美债和美元下跌：市场综述",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "中国如何反击美国对AI芯片实施的新限制",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+    "title": "美国将中国存储芯片公司长鑫存储（CXMT）移出五角大楼黑名单",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "“马可·卢比奥万岁”的口号响彻迈阿密古巴流亡者聚居地",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven",
+    "title": "全球糖价下跌后，印度增加免税糖进口",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Mercuria 将向阿根廷运送自2018年以来的首批石油进口",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018",
+    "title": "特朗普对古巴的打击考验由卡尼、卢拉和辛鲍姆打造的阵营",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "市政债券遭投资者撤资，经历1981年以来最糟糕的12月",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+    "title": "美国袭击古巴令市场承压，铝价在金属抛售潮中下跌",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴打击行动：缺乏最终方案，特朗普的政策恐将导致战略失败",
-    "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/cuba-strikes-without-an-endgame-trump-s-policy-courts-strategic-failure",
+    "title": "新规规定印尼将获得矿山收益的60%",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/indonesia-to-take-60-of-the-benefits-from-mines-in-new-rule",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "地缘政治紧张局势升级，比特币在5万美元下方徘徊",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
+    "title": "香港地铁寻求通过首次熊猫债发行筹资22亿美元",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "中国人工智能：温斯顿·丘吉尔能在2027年教DeepSeek什么？",
-    "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/chinese-ai-what-can-winston-churchill-teach-deepseek-in-2027",
+    "title": "Emkay称，Nifty可能横盘至3月",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "SEC为废除一项已有数十年历史、获Citadel Securities支持的规则辩护",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+    "title": "尽管日元疲软，策略师仍淡化干预威胁",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "受暖和天气影响，美国天然气价格创近一年来最大跌幅",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+    "title": "蚂蚁集团旗下灵波科技为人形机器人业务扩张融资8.98亿美元",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普对古巴的打击取得小胜，却带来重大风险",
-    "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/trump-s-cuba-strike-was-a-minor-success-raising-major-risks",
+    "title": "万科考虑重组19亿美元境内债券的计划",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/vanke-mulls-plan-to-restructure-1-9-billion-of-onshore-bonds",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "普京在与斯图布通话时承认俄罗斯导弹偏离航向进入芬兰",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+    "title": "美元走弱提振金价上涨，交易员淡化对古巴袭击的关注",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴打击行动考验下周即将接掌国会的民主党人",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/democrats-face-question-of-how-to-halt-trump-s-global-strikes",
+    "title": "道奇队老板马克·沃尔特体育帝国迅速瓦解的内幕",
+    "url": "https://www.bloomberg.com/news/features/2026-12-29/inside-the-rapid-fracturing-of-dodgers-owner-mark-walter-s-sports-empire",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国袭击古巴，特朗普警告谈判失败将发动更多袭击",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+    "title": "韩国全球领先的股市涨势演变成AI警示案例",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普关于古巴的说法遭抨击：“那些无人机都是小孩子玩意儿”",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-claim-of-cuban-drone-threat-hits-a-barrage-of-skepticism",
+    "title": "12月29日最新石油市场新闻与分析",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "铭记缅因号",
+    "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "2027年最值得随身携带的热门书籍",
+    "url": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/",
     "type": "News",
     "source": "Buzzing"
   },
@@ -3276,18 +2988,6 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "国会中最令人震惊的议员甚至还没有宣誓就职",
-    "url": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "一个星暴星系",
-    "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
     "title": "分析人士称，美国分享的古巴无人机照片“令人失望”",
     "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
     "type": "News",
@@ -3306,8 +3006,20 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "被罢黜的总理谢赫·哈西娜誓言，在试图返回孟加拉国失败后再次尝试",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "弗兰克·加德纳：对古巴的打击“并非毫无征兆”",
     "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "日本处决在护理院刺伤19人的男子",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "type": "News",
     "source": "Buzzing"
   },
@@ -3402,20 +3114,104 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "支持内塔尼亚胡的抗议者与以色列警方发生冲突，造成13名警员受伤",
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "title": "美国将长鑫存储从五角大楼中国军事公司名单中移除 - WSJ",
+    "url": "https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "视频：韩国各地的韩国美食正逐渐消失——BBC亲自下厨，探寻原因",
-    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "title": "为什么中国在训练演习中仍使用二战时期的T-34/85坦克和冷战时期的J-8战机 - South China Morning Post",
+    "url": "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国芯片设计商Alkaidsemi、电池材料制造商Kunlun在香港上市首日上涨 - Reuters",
+    "url": "https://www.reuters.com/markets/asia/chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-hong-kong-2026-12-29/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国一名教师因提出以报名成为器官捐献者换取补考而遭批评 - South China Morning Post",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379608/china-teacher-slammed-offering-make-exams-exchange-organ-donor-sign-ups",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "回顾2026年：定义中国芯片自主化进程的里程碑 - South China Morning Post",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国将巴基斯坦卫星定位精度提升至0.4米 - South China Morning Post",
+    "url": "https://www.scmp.com/news/china/science/article/3379586/china-boosts-pakistans-satellite-positioning-accuracy-04-metres-amid-indian-rivalry",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "创纪录的基金清盘潮中，中国养老主题FOF面临赎回浪潮 - South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3379559/chinas-pension-themed-fofs-face-wave-liquidations-amid-record-fund-closures",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "机器人制造商埃斯顿、教育科技公司豆神支持中国实体 AI 公司飞渡 - Dealroom",
+    "url": "https://app.dealroom.co/news/note/robot-maker-estun-edtech-doushen-back-china-physical-ai-firm-feidu",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国港口集装箱吞吐量持续大幅增长 - The Maritime Executive",
+    "url": "https://maritime-executive.com/article/chinese-ports-continue-to-record-large-container-volume-increases",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "香港的何诗蓓、中国的谷爱凌：最能定格这一年的6个瞬间 - South China Morning Post",
+    "url": "https://www.scmp.com/sport/china/article/3379588/hong-kongs-siobhan-haughey-chinas-eileen-gu-among-6-moments-best-capture-year",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "特朗普发表涉华言论后，大豆周一收跌 - Barchart.com",
+    "url": "https://www.barchart.com/story/news/9458767/soybeans-close-with-monday-losses-following-trump-china-comments",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "市场救援还是复苏？中国股市面临2027年的关键考验 - South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "受中国芯片担忧和南非天气影响，谷物和畜牧产品出现避险抛售 - AgWeb",
+    "url": "https://www.agweb.com/markets/grain-and-livestock-see-risk-selling-tied-china-chip-concerns-sa-weather",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "习近平和中国将从美国对古巴的打击中吸取的教训 - Council on Foreign Relations",
+    "url": "https://www.cfr.org/articles/the-lesson-xi-and-china-will-learn-from-the-u-s-strike-on-cuba",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "德国为何从中国进口的机械比出口的还多？ - South China Morning Post",
+    "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports",
     "type": "News",
     "source": "Buzzing"
   },
   {
     "title": "中国在矿产领域的主导地位是否在特朗普对古巴发动袭击中发挥了作用？ - South China Morning Post",
     "url": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国收紧机上充电宝规定，被认为将提振充电器制造商安克 - Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
     "type": "News",
     "source": "Buzzing"
   },
@@ -3432,6 +3228,12 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "中国如何反击美国对AI芯片实施的新限制 - Bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "中国培育钻石重塑全球奢侈品市场 - The Journal Record",
     "url": "https://journalrecord.com/2026/12/28/china-lab-grown-diamonds-global-diamond-industry/",
     "type": "News",
@@ -3440,108 +3242,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "北京对《沙丘》和基利安·姆巴佩的敏感揭示了什么 - Le Monde.fr",
     "url": "https://www.lemonde.fr/en/opinion/article/2026/12/28/what-beijing-s-thin-skin-over-dune-and-kylian-mbappe-reveals_6814909_23.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国11月经香港净黄金进口量环比下降17.8% - Mining.com",
-    "url": "https://www.mining.com/web/chinas-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国呼吁在全新的全面性81条法律中开展“国际合作”——草案护栏自2017年以来一直在制定 - Tom's Hardware",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国造纸业前11个月利润下降3.5% - Papnews",
-    "url": "https://www.papnews.com/china-paper-industry-profits-january-november-2026/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "特朗普称美联储是美国比中国和俄罗斯更大的敌人 - The Hill",
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国威胁实施出口禁令，稀土股大涨。历史发出2027年警示。 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "美国芯片限制可能招致中国报复，大豆和谷物价格大跌 - Bloomberg.com",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "美国将中国的CXMT从五角大楼中国军事企业名单中移除，Micron股价下跌（MU） - Seeking Alpha",
-    "url": "https://seekingalpha.com/news/4686970-us-removes-chinas-cxmt-from-pentagon-list-of-chinese-military-companies-micron-slides",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "美国芯片出口限制或将使Bloom Energy股价受益 - Barron's",
-    "url": "https://www.barrons.com/articles/bloom-energy-stock-china-chip-export-restrictions-ab68354c",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "特朗普称美国对华农业贸易“已死”，谷物和棉花期货遭重挫 - Barchart.com",
-    "url": "https://www.barchart.com/story/news/9454454/grain-cotton-futures-hit-hard-as-trump-says-u-s-ag-trade-with-china-is-dead",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "《汉密尔顿》被迫取消在中国和香港的巡演日期 - The Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lifestyle/arts/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-1236786352/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国和俄罗斯谴责对古巴的“非法”打击行动，承诺提供支持 - The Hill",
-    "url": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "通知显示，美国将长鑫存储从五角大楼的中国军事企业名单中移除 - Reuters",
-    "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国2027年关税调整及其对进口商的影响 - China Briefing",
-    "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "美国芯片法案揭秘：目标是什么、中国可能如何反击，以及接下来会怎样 - South China Morning Post",
-    "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国启动国家数据基础设施，为其人工智能经济提供动力 - The Diplomat – Asia-Pacific Current Affairs Magazine",
-    "url": "https://thediplomat.com/2026/12/china-mobilizes-national-data-infrastructure-to-power-its-ai-economy/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "《汉密尔顿》世界巡演取消中国站演出 - Playbill",
-    "url": "https://playbill.com/article/hamilton-world-tour-cancels-china-engagements",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "中国芯片法案和古巴空袭拖累，华尔街开盘走低 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/wall-st-opens-lower-china-143436169.html",
     "type": "News",
     "source": "Buzzing"
   },
@@ -3834,6 +3534,18 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "Willow Notetaker for iOS - 随身可用的会议笔记",
+    "url": "https://www.producthunt.com/r/YYWKUQDXJEBTJM",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Lanes by Polylane - 持续改进你软件的自主智能体",
+    "url": "https://www.producthunt.com/r/CWWCLEUFM3CMWJ",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "Claude Cross-Project Messaging - 让你的 Claude 项目彼此交流",
     "url": "https://www.producthunt.com/r/IKDPB44LTGOUG4",
     "type": "News",
@@ -3966,140 +3678,206 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "Figma for ChatGPT - 无需离开 ChatGPT，即可完成设计、编写规格并交付编码",
-    "url": "https://www.producthunt.com/r/RBBJOUDPCTK3AM",
+    "title": "SEC 如何将比特币（BTC）、稳定币和代币化资产纳入经纪账户 - CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Loglane - 为你和你的代理提供免费的开源可观测性",
-    "url": "https://www.producthunt.com/r/RNEQ26IRLMFZSD",
+    "title": "Elizabeth Holmes的律师就推翻其定罪的请求出庭 - Yahoo",
+    "url": "https://www.yahoo.com/news/us/articles/lawyers-elizabeth-holmes-head-court-004515612.html",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴遭袭打压风险偏好，纳斯达克指数和标普500指数收跌 - Reuters",
-    "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+    "title": "私募股权支持的 Blue Star Donuts 在“玫瑰之城”经营14年后关门歇业 - Oregon Public Broadcasting - OPB",
+    "url": "https://www.opb.org/article/2026/12/28/blue-star-donuts-doughnuts-food-portland-oregon-business/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "黄仁勋：英伟达将成为一家“前沿 AI 模型公司”。据报道，其最大客户 SpaceX 如今成了竞争对手 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
+    "title": "标志性零售商 Carter’s 关闭近 40 家门店，另有 150 家面临关闭 - Fox Business",
+    "url": "https://www.foxbusiness.com/retail/iconic-retailer-carters-closes-nearly-40-stores-150-chopping-block",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "华盛顿州这些新法律将于周五生效 - Washington State Standard",
-    "url": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+    "title": "市政债券损失创1981年以来最惨淡的12月，投资者纷纷撤资 - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - ABC News - 突发新闻、最新新闻和视频",
-    "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+    "title": "报道称，美国袭击古巴前有人在 Polymarket 下赌注 - HuffPost",
+    "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "比尔·盖茨已向一家新成立的非营利组织捐赠至少100亿美元 - The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
+    "title": "中国汽车制造商如何规避欧洲关税：在西班牙生产电动汽车 - WSJ",
+    "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "明尼苏达州南部一家平价酒吧即将关闭，业主评估其未来 - Bring Me The News",
-    "url": "https://bringmethenews.com/minnesota-lifestyle/dive-bar-in-southern-minnesota-to-close-as-owners-assess-its-future",
+    "title": "迈阿密机场法国航空航班疑似遭遇威胁，引发安检搜查，地面停飞令已解除 - Fox News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORFV1eFF3d0N5cDBWX3U2VFUzbjZ5bzV3VWZsS0NnSUlobGQ5Smc2bk9qOFpKTXhfRTBFOFFBMENjMldpVUlSN1NCRk1SU3l1ejRiTjdYX0xVOURXZ3pmS2JwdGpiYk9JQzJuenNtSUhOVUhFNGVGX2FGQ0lnSVF1MFg1NmlyMWZ6VUYyLVRfeEptMlVfV2MyMlB2R20yZ2dsa0tWVDV2bnk0WW1ub0NrM2tUU1N1Z2dBU0lwZS1CeWJxYTFKWlE?oc=5",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "“七巨头”股票现在便宜吗？（提示：只有一只） - The Motley Fool",
-    "url": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/",
+    "title": "风暴来袭、古巴遭袭之际，美国周一航班取消数量超过1,100架次 - Forbes",
+    "url": "https://www.forbes.com/sites/conormurray/2026/12/28/us-exceeds-1100-flight-cancellations-monday-amid-storms-cuba-strikes/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "伯尼·桑德斯点名批评“为末日做准备”的亿万富翁：“他们知道什么是我们不知道的？” - Fortune",
-    "url": "https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/",
+    "title": "Elizabeth Holmes的律师就最新一次撤销定罪的尝试出庭 - ABC News - 突发新闻、最新新闻和视频",
+    "url": "https://abcnews.com/US/lawyers-elizabeth-holmes-head-court-latest-attempt-throw/story?id=139223932",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普对古巴的打击暴露了美国石油和天然气出口面临的风险 - Politico",
-    "url": "https://www.politico.com/news/2026/12/28/trumps-cuba-strike-risk-u-s-energy-exports-01228439",
+    "title": "中国汽车制造商将在海外建造更多工厂 - The Economist",
+    "url": "https://www.economist.com/the-world-in-brief/2026/12/28/4a66d05e-81e9-445b-8a91-3e2d31a75d35",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "圣诞档票房：AMC Theatres观影人次超620万，收入创纪录 - Deadline",
-    "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+    "title": "2026年12月26日周六，1.16亿美元头奖的Powerball中奖号码：查看俄亥俄州所有中奖奖项 - WKYC",
+    "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国联邦航空管理局调查堪萨斯城空域一架私人飞机与达美航空航班险些相撞事件 - KSHB 41 Kansas City",
-    "url": "https://www.kshb.com/news/local-news/faa-investigating-close-call-between-private-plane-and-delta-flight-in-kansas-city-airspace",
+    "title": "一辆即将迎来百岁生日的239吨蒸汽机车将离开洛杉矶，前往阿尔伯克基的新家；它将由柴油机车牵引，踏上约三天的旅程，因为让它重获新生的志愿者眼看着它的存放费用不断上涨 - Autonocion.com",
+    "url": "https://www.autonocion.com/us/239-ton-steam-locomotive-leaving-los-angeles-albuquerque/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "独家纽约男子称在高档 Equinox 蒸汽房内遭强奸，就在法官发出令人不寒而栗的警告数月后 - New York Post",
-    "url": "https://nypost.com/2026/12/28/real-estate/nyc-man-claims-he-was-raped-inside-swanky-equinox-steam-room/",
+    "title": "投资者终于开始质疑 OpenAI 是否值万亿美元估值 - Gizmodo",
+    "url": "https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "华盛顿州新法律将于2027年生效 - KING5.com",
-    "url": "https://www.king5.com/article/news/politics/state-politics/new-washington-state-laws-new-year/281-a47154f1-4daf-4dac-96d4-da00b91dba9e",
+    "title": "受人工智能带动的进口激增影响，美国商品贸易逆差创下纪录 - Reuters",
+    "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - AP News",
-    "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+    "title": "人工智能数据中心热潮扩大贸易逆差 - Wolf Street",
+    "url": "https://wolfstreet.com/2026/12/28/ai-data-center-mania-blows-out-trade-deficit/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国打击古巴后，汽油价格会上涨吗？需要了解什么 - USA Today",
-    "url": "https://www.usatoday.com/story/money/2026/12/28/us-invasion-cuba-gas-prices/93395499007/",
+    "title": "特朗普称美联储是美国“最大、最危险的敌人” - ABC News - 突发新闻、最新新闻和视频",
+    "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "家庭对特朗普账户有疑问。一位参与制定该政策的华盛顿大学专家给出了答案 - STLPR",
-    "url": "https://www.stlpr.org/economy-business/2026-12-28/st-louis-trump-accounts-wash-u-expert",
+    "title": "美国联邦航空管理局周一晚取消奥斯汀机场的临时飞行限制 - KVUE",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZnRSTi1tdjJvREpWSDM3UkkzMXM5YTdTTTZaZFJCelA0SzZDSlV3LXdsN3BxbXYtMjZQcmFaVG53cUdoV1QwMkhyeFVScktFZ2RLY0U1R0ZMbkp2blE0RGVPX3IyM3Jmb000R25MOVdzMmNsaWNXd1NZSEtVVDlLOE50SURsQnFqNzhuOTVNNlhTZHpwX0RBNDd2X3B2QWU5eVRWY0VxNmRleFJWbEVyOU1qcnBQb3NORVJGbXhsdnd1V3B6R1oyRGgtWnhIN0JRbnlOZUZkaw?oc=5",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "数十个新创建的 Polymarket 账户押注美国与古巴冲突并获胜 - WSJ",
-    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+    "title": "资金经理将目光投向大型科技股以外领域，2027年值得买入的最佳股票 - Forbes",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGNZVlNoTHNYSVVMSG9mUVdTWVJqVXh2S01JUE1LTHJ4Qkxlc0hSeTRBblM2STd2UzR6TGIwOWstamlwNS1LY0w5dFFZV00wMi10cFdrdFdfXzIzdUVqVUgxVEJnRGFUYWo1ZEdKMkFVV3lubzI5bG53NHBvTWQxTDVDMG5Tak4xOHp5dFZ5MTRGd0ZBS1NxYU9CLVNZRWZ6bG1IcXZJWGJzRk1COGEw?oc=5",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "2026年的Nvidia：年度回顾与未来展望 - Euronews.com",
-    "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+    "title": "Nvidia首席执行官黄仁勋表示，公司将成为一家“前沿AI模型公司” - TechSpot",
+    "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "FAA因“贵宾行程”在奥斯汀机场实施临时飞行限制 - KXAN Austin",
-    "url": "https://www.kxan.com/news/local/austin/austin-airport/faa-issues-temporary-flight-restriction-at-austin-airport-for-vip-movement/",
+    "title": "今日股市：限制芯片出口法案令科技股承压，道指、标普500指数和纳斯达克指数收跌；对古巴的打击加剧地缘政治风险。 - MarketWatch",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "达美航空一航班在与一架私人飞机有关的事件中触发空中碰撞警报后安全降落 - CNN",
-    "url": "https://www.cnn.com/2026/12/28/us/delta-alert-avoids-collision-kansas-city",
+    "title": "英伟达股价在一连串不祥征兆中蹒跚迈入新年 - Barron's",
+    "url": "https://www.barrons.com/articles/nvidia-stock-china-chip-exports-trump-3027daaf",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "我的近乎完美的3只ETF投资组合：靠股息退休 - Seeking Alpha",
-    "url": "https://seekingalpha.com/article/4980452-my-near-perfect-3-etf-portfolio-for-retiring-on-dividends",
+    "title": "Nvidia股价较峰值下跌41%。这是我会开始加仓的价格。 - The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Polymarket 古巴投注：61个新账户有望获得14.3万美元 - ClashReport",
+    "url": "https://clashreport.com/world/articles/61-new-polymarket-accounts-bet-on-cuba-strike-early-eye-143-000-payout-e2cimqucqfu",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "沃伦·巴菲特现在会买入英伟达吗？ - Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-buy-nvidia-now-232002448.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "马斯克称，数百万个新近申领的特朗普账户将“尽快”获得免费的SpaceX股票 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/musk-says-millions-of-newly-claimed-trump-accounts-will-get-free-spacex-stock-as-soon-as-possible-133437178.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "美国将中国主要芯片制造商移出军事企业名单，Micron、SK Hynix股价下跌 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVUlJYnJrMF9rRHdfQ0dHQUtJUWZxOEk3ajVBY3JsWm1KTFpLd19BTTdWVTVBa3lJYThrY29HQjJaWmZIcW8tNWp4QnFEWFVqSkd6emtLWjlESkZ6RTFDSTJZcTRYMFpjRDRONU9iTlBRaVRWdktON3pTZFNVM1pJY0llWTgtQ2FxMm5uY203dXNXNU9tMEYtRi1KbGhyVTdNUXVxdXFUR2Zkb0ttYW5CbjREMHVqeFhuQ1ZVU0ZyM3ZQV0MyajZHXzJsSkhHMGdwa2NhWlNqU3NpQzlSZWc?oc=5",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "比特币（BTC-USD）今日：古巴罢工推动加密货币价格今日走低 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cuba-143750443.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国威胁实施出口禁令，稀土股大涨。历史发出2027年警示。 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "古巴遭袭及美国芯片出口禁令令股市承压 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "在古巴，白宫面临的经济局面可能比在伊朗更简单",
+    "url": "https://finance.yahoo.com/markets/article/in-cuba-the-white-house-could-have-a-simpler-economic-picture-than-in-iran-232105008.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "据《金融时报》报道，OpenAI营收增速放缓，第四季度业绩未达预期 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "高端牛排连锁餐厅经营30年后关闭门店 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/small-business/articles/high-end-steakhouse-chain-closes-023700850.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "特朗普签署针对中国的AI芯片出口限制令，芯片股下跌 - Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4188,62 +3966,44 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "一位67岁投资者以286美元买入1,000股美光股票，刚看到五角大楼在中国长鑫存储（CXMT）问题上的立场逆转，股价随即下跌3%。她的47.4万美元收益还剩多少？ - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/67-old-bought-1-000-164712469.html",
+    "title": "美国人对痴呆症护理的理解一直都错了吗？",
+    "url": "https://nytimes.visitlink.me/T3hINx",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "高盛预计，到2027年，AI支出将达到1.4万亿美元，不管数据中心是否遭到反对 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html",
+    "title": "美国导弹袭击伊朗一所学校的那个早晨（赠阅文章）",
+    "url": "https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html?unlocked_article_code=1.bVE.LvXc.GFlUs20mP-pD&smid=bs-share",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Disney将从2027年起削减部分员工配偶的医疗保险 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html",
+    "title": "官员称，在俄勒冈州被警方开枪打死的女子当时手无寸铁",
+    "url": "https://nytimes.visitlink.me/l5XA2Q",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "2027年市场、人工智能和医疗保健领域的预期 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html",
+    "title": "观点特朗普对古巴发动打击是一个冷战陷阱",
+    "url": "https://nyti.ms/4k7xSZN",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "比特币因芯片限制措施引发的担忧而下跌，加密货币股盘前走低 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-premarket-bitcoin-131200744.html",
+    "title": "美国打击行动助推马可·鲁比奥重塑古巴的目标（赠阅文章）",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html?unlocked_article_code=1.bVE.7LrS.GGo0xXl61T_Q",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Super Micro因股份额度即将耗尽，寻求批准增发7.5亿股 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-seeks-approval-750-133102546.html",
+    "title": "特朗普关于台湾的言论暗示重大政策转变（赠阅文章）",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html?unlocked_article_code=1.bVE.hy-P.uWTp7FxOc0kD",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "受中国法案担忧及古巴打击行动影响，华尔街下跌；芯片制造商股价走低 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Anthropic 股价一路飙升，而 OpenAI 面临 200 亿美元难题 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "特朗普对古巴采取行动，石油、比特币和黄金市场作出反应 - Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-bitcoin-gold-markets-react-080257391.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Google 跟进 Anthropic，阻止 AI 破解“广泛使用的加密技术” - Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+    "title": "古巴局势实时更新：美国对无人机和导弹目标发动军事打击，特朗普称",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4350,44 +4110,68 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "观点社区餐馆正陷入困境",
-    "url": "https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html?smid=bsky-nytopinion",
+    "title": "智库称，伯纳姆应确保99%的人居住在距离免费社区空间一英里以内",
+    "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "新法律让纽约州居民更容易购买胡椒喷雾",
-    "url": "https://nyti.ms/4lrJbhV",
+    "title": "在爱尔兰，我们迫切需要更多住房。但我们不需要它们零星散布在乡间 Cian Ginty",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "观点每个镀金时代都有它应得的美学",
-    "url": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html?smid=bsky-nytimes",
+    "title": "一场搞砸的派对：我年满50岁——独自跳舞、哭泣，打扮成Geri Halliwell",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-party-that-went-wrong-i-turned-50-dancing-alone-crying-dressed-as-geri-halliwell",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "《汉密尔顿》称其未获准在中国巡演",
-    "url": "https://nyti.ms/4ACMDKl",
+    "title": "我们的消费即弃型社会如何制造出“日益高涨”的有毒电池废弃物浪潮",
+    "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "为扩张帝国，鲁比奥和特朗普将历史视为强者的胜利（赠阅文章）",
-    "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html?unlocked_article_code=1.a1E.g_kf.8mjZNqbwAxVV",
+    "title": "“被关在那间黑暗的房间里，我失去了时间感”：遭绑架并被强奸、成为报复阿萨德政权对象的女性",
+    "url": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "数千人将响应内塔尼亚胡号召，在以色列举行新一轮反政府集会",
-    "url": "https://nyti.ms/4ujknuL",
+    "title": "受类似千年虫的漏洞影响，数百万台英国电视可能在2038年停止工作",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "观点克林特·伊斯特伍德是最早陷入困境的白人男性",
-    "url": "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html?smid=bsky-nytimes",
+    "title": "目击者描述水上摩托冲入墨尔本海滩游泳者人群、造成两人死亡的“如同战区般”瞬间",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "古巴遭袭后，特朗普称“我们还没结束”；联合国安理会将举行紧急会谈——直播",
+    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "水上摩托艇和机动车一样，可能致命。澳大利亚的海滩必须对所有人免费开放且安全 Paul Daley",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/29/jetski-altona-beach-melbourne-australia-ntwnfb",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "富勒姆有意聘请维托尔·佩雷拉接替备受质疑的阿韦洛亚",
+    "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "霍索恩AFL球员贾曼·因佩在默里河船只倾覆后失踪",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4464,74 +4248,14 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "“美国人终于来了——我却睡过了”：有限的袭击令古巴人困惑又愤怒",
-    "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+    "title": "统治古巴的六位领导人",
+    "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普声称古巴无人机对美国构成威胁，但并非所有人都信服",
-    "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "詹尼·因凡蒂诺承诺详细说明已取消的国际足联“Forward Enterprise”计划的成本",
-    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "强风暴给美国东西海岸带来暴雨和降雪",
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "迈阿密的古巴裔美国人欢呼支持特朗普，并庆祝美国对古巴的打击",
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "2026年是比特币炒作热潮消退的一年吗？ Nils Pratley",
-    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "民主党和共和党议员谴责美国对古巴发动“无端”空袭",
-    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "微小的快乐：作为一名在职家长，午后小憩不仅仅是补觉，更是一种自我关怀",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/tiny-joys-working-parent-afternoon-nap-sleep-self-care",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "震撼的 Shoegaze 乐曲、粗粝的同性恋颂歌——这会是 Dexys 的最后一搏吗？今年你可能错过的五星专辑",
-    "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "告别2026——这一年，一切都不像表面那样，每个人都在试图欺骗我们 Brigid Delaney",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "软糯香甜，准备好登上大银幕：黏糖太妃布丁迎来好莱坞式改造",
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/sticky-toffee-pudding-california",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "古巴总统指责美国发动“毫无正当理由”的袭击，世界各国领导人谴责这次打击",
-    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "title": "2026年中国股市遭遇“极其惨烈”的科技股抛售潮",
+    "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4668,158 +4392,176 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "中国进口价格上涨威胁欧洲廉价商品红利",
-    "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+    "title": "Show HN: 与好友一同开启——免费在线 2027 新年时光胶囊",
+    "url": "https://unsealwithfriends.com/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "电网延迟威胁英国向电动公交车和卡车转型",
-    "url": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1",
+    "title": "Show HN: 3D呈现墨尔本，真实的有轨电车、火车和公交车实时运行",
+    "url": "https://melb.now/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Replantio – 在地球上的任意位置绘制一片区域，看看那里适合种植什么",
-    "url": "https://github.com/gdavidss/replantio",
+    "title": "Show HN: Midnight View Lounge——一扇实时播放韩国15个景观的窗口",
+    "url": "https://allnightarcade.com/p/lounge/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Stem Fission：一种新的音乐音源分离模型",
-    "url": "https://github.com/facebookresearch/stem-fission",
+    "title": "Show HN: Efimera——我编写了一个运行 Python 的操作系统",
+    "url": "https://utilitar.io/efimera",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 作为一个小村庄的康威生命游戏",
-    "url": "https://maratmingazov.github.io/conway-village/",
+    "title": "Show HN: 为一款已有 20 年历史的 WoW 模拟器引入 AAA 级 HTN 和 Utility AI",
+    "url": "https://github.com/HearthCraft-Dev/hearthcraft",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 为 Mac 自动控制外接显示器亮度",
-    "url": "https://github.com/not-cr4ck3d/bright-timer",
+    "title": "Show HN: 类似色 – OKLCH、APCA 与 Tailwind v4 颜色令牌工作室",
+    "url": "https://analogouscolor.com/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: KISSMatrix——将任何智能手机变成无线 33 宏键盘",
-    "url": "https://github.com/ngu25/KISSMatrix",
+    "title": "Show HN: 分布式 AI 推理",
+    "url": "https://teale.com/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Kalino——OpenAI Skydive 的 10 MB 开源替代品",
-    "url": "https://github.com/anycua/kalino",
+    "title": "Show HN: 使用梯度下降进行房间均衡",
+    "url": "https://github.com/zhengnanli/roompeq",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 学习游艇船员与船长理论知识及3D模拟练习",
-    "url": "https://yacht-simulator.up.railway.app/",
+    "title": "Show HN: AntiTox Code VS Code 扩展现已上线：编辑器中的 AI 编程代理",
+    "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 权重空间剪枝——LLM 智能体通过编辑权重来剪枝模型",
-    "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+    "title": "Show HN: Arbor：一款能为你命名并归档截图的应用",
+    "url": "https://testflight.apple.com/join/Wy5aYg76",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Sukoon，一款开源的视频和音频背景噪音消除工具",
-    "url": "https://ahegazy0.github.io/sukoon/",
+    "title": "Show HN: 适用于小型 Shopify 商品目录的免费 HTS 编码查询工具",
+    "url": "https://lowlatencykit.com/tariff/en/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Prompt Compressor——一款可减少约 20% 提示词 Token 的 MCP 服务器",
-    "url": "https://github.com/Stason1985/prompt-compressor",
+    "title": "Show HN: Wordle2 – 免费无限畅玩 Wordle，提供 5 个字母的谜题",
+    "url": "https://wordle2.org/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Vimdaily，每天练习 Vim 动作",
-    "url": "https://www.vimdaily.dev/",
+    "title": "Show HN: Chorus Review——通过多模态评审解决代码评审瓶颈",
+    "url": "https://buildwithchorus.com/review",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 在线抛硬币——公平猜正反面，三局两胜/五局三胜",
-    "url": "https://flip-a-coin.us/",
+    "title": "Show HN: 帮助你妥善关闭失败创业公司的免费工具",
+    "url": "https://startupclosure.com/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Hen——现代、安全的系统编程语言",
-    "url": "https://henlang.github.io/Manual/",
+    "title": "Show HN: 一款帮你找到最佳观影座位的简单工具",
+    "url": "https://www.theseatview.com/new-york/amc-lincoln-square",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Denkink – Mac 上最流畅的无限画布，支持 P2P 和智能体",
-    "url": "https://denkink.app/",
+    "title": "Show HN: Cowork.fm——八位陌生人，一家电台，每天一个新房间",
+    "url": "https://cowork.fm/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Subcode——一个代码与网格合二为一的电子音乐工作室",
-    "url": "https://www.subcode.studio/",
+    "title": "Show HN: Hledger-anywhere – 在浏览器中运行 hledger",
+    "url": "https://hledger.gru.fi/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: MCP Trust Lens – MCP 服务器静态能力与 rug-pull 扫描器",
-    "url": "https://pabloian92.github.io/mcp-trust-lens/",
+    "title": "Show HN: Lyricist - 一款精美简约的 Mac 音乐播放器",
+    "url": "https://saarthurr.github.io/lyricist/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 还在照看你的智能体？",
-    "url": "https://github.com/traccia-ai/traccia-py",
+    "title": "Show HN: Branchweft——rebase 后的交互式 PR 差异查看器",
+    "url": "https://metraflaxtech-png.github.io/branchweft/review.html",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Pi 自由手绘记忆。Token 消耗减少 30%，任务耗时缩短 40%",
-    "url": "https://github.com/shovon/pi-freehand-memory",
+    "title": "Show HN: Jet.fish——一款使用 Rust 和 wgpu 构建、经 GPU 加速的终端模拟器",
+    "url": "https://github.com/pindash-io/jet.fish",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: PinMCP – MCP 的本地 SHA-256 锁文件、MCP03 扫描器和 STDIO 代理",
-    "url": "https://github.com/rohandhar6824-debug/pinmcp",
+    "title": "Show HN: 《Samizdat》——一款使用标准扑克牌的双人纸牌游戏",
+    "url": "https://stomatopoda-arcade.github.io/samizdat/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: Sup.horse——无需注册、适用于网络不佳环境的语音聊天室",
-    "url": "https://sup.horse/hall/1hackernews1bbg4xx3anf3zj6",
+    "title": "Show HN: VinylMIDI – 先拆分音频音轨，再转换为可编辑的 MIDI",
+    "url": "https://vinylmidi.com/audio-to-midi",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 一款适用于所有 ESP-32 的开放式无线电",
-    "url": "https://github.com/simantic-dev/esp-open-radio",
+    "title": "Show HN: Mantle——裸机系统编程",
+    "url": "https://mantlelang.com/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: RSS/Atom 主题的 3D 地图",
-    "url": "https://feedrule.github.io/indexer/topics",
+    "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好",
+    "url": "https://omalled.com/projects/apps/uncraq/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: LuaJato——搭载复制与修补式 JIT 的 Lua 5.5",
-    "url": "https://edubart.github.io/luajato/",
+    "title": "将 Merkle 树作为最后一道防线（也是一项挑战！）",
+    "url": "https://blog.magnolia-ca.eu/signer/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Show HN: 在浏览器标签页中本地运行 DeepSeek Harness（AI 代理）",
-    "url": "https://miuagent.com/",
+    "title": "重新审视有效机器学习（2011）",
+    "url": "https://blog.janestreet.com/effective-ml-revisited/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "由于缺乏资金，Linux man-pages 不再维护",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "ReFlex：通过精化验证 Rust 中的真实分布式系统",
+    "url": "https://arxiv.org/abs/2612.17672",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "肮脏人类双手许可证 v1.0",
+    "url": "https://whirling.top/fhh/",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4860,6 +4602,18 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "主体软件：朝鲜IT工作者日常使用的软件揭秘 [视频]",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "OpenSSH：10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "galaxy.ansible.com 目前因安全漏洞而宕机",
     "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2",
     "type": "News",
@@ -4874,6 +4628,12 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "你是说这是二维码做出来的？",
     "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国护照签发证书中的不安全 RSA 密钥",
+    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
     "type": "News",
     "source": "Buzzing"
   },
@@ -4914,32 +4674,8 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "Vistara：让 CXL 成为现实",
-    "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Dither 编程语言",
-    "url": "https://dither-lang.netlify.app/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "ARM 上的 Java：深入探究鲜为人知的硬件 JVM",
-    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "远距离幽灵式伪共享",
-    "url": "https://orlp.net/blog/spooky-false-sharing/",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法。映射、幺半群与前缀扫描",
-    "url": "https://chunkofcoal.com/posts/gpu-json/",
+    "title": "从下令到打击仅用32分钟：看美国如何袭击古巴",
+    "url": "https://on.wsj.com/3WTZvOr",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5082,8 +4818,38 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "《Werwulf》影评：罗伯特·艾格斯的哥特式血腥盛宴",
-    "url": "https://on.wsj.com/4B4gKeN",
+    "title": "DeepMind一位高级安全负责人解释该实验室如何利用AI审查智能体",
+    "url": "https://bit.ly/4keAx4b",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Anthropic详细说明了其在备受争议的测试中收集了多少设备数据",
+    "url": "https://bit.ly/4kCo1N0",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "美国在古巴的打击目标是外观粗糙、似乎廉价的武器",
+    "url": "https://bit.ly/4kgJ7PS",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "卫星图像显示古巴无人机设施遭美国空袭后的损毁情况",
+    "url": "https://bit.ly/4BYlnqU",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "阅读特拉维斯·卡兰尼克提出的《人工智能权利法案》，该法案“旨在保护我们免受大型人工智能实验室的影响”",
+    "url": "https://bit.ly/4DqaZtx",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "8位高盛高管分享他们在2026年喜欢读、听和看的内容",
+    "url": "https://bit.ly/4B1ddxQ",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5196,38 +4962,8 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "Google 限制对 Gemini 的密码学研究，加入 Anthropic 和 OpenAI 的行列",
-    "url": "https://bit.ly/3VNQN3Z",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "亿万富翁投资人 Michael Moritz 表示，AI 初创公司明年应做好融资收紧的准备",
-    "url": "https://bit.ly/4BVppQD",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "抗衰老行业绕过大型临床试验的去处",
-    "url": "https://bit.ly/4lrLK3v",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "我的所有员工都会大声与 AI 对话。我们的电话亭总是满员——我们正想办法再增加一些。",
-    "url": "https://bit.ly/4AICko8",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "埃隆·马斯克表示，SpaceX 将“尽快”向特朗普账户捐赠更多股份",
-    "url": "https://bit.ly/4AHmv0T",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "我每年花费高达 2,000 美元来保持红发发色并做吹风造型。这让我在职场上受到更好的对待。",
-    "url": "https://bit.ly/4DlPycV",
+    "title": "民主党人对抗特朗普古巴政策的作战计划内幕",
+    "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5370,152 +5106,146 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "美国人正在为充满不确定性的2027年备战",
-    "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+    "title": "无人机袭击致一名印度海员在悬挂安提瓜和巴布达国旗的船只上丧生",
+    "url": "https://reut.rs/3XZbUkA",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "《哈利·波特》电视剧为 HBO 带来创纪录的观众人数",
-    "url": "https://reut.rs/4k658C0",
+    "title": "印尼矿业股在政府新出台的60%征税规定后下跌",
+    "url": "https://reut.rs/4ahAvno",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "据《Valor》报道，中国京东正洽谈收购巴西Magazine Luiza的少数股权",
-    "url": "https://reut.rs/4k6ipt6",
+    "title": "闪电队中锋杰克·冈策尔疑似头部受伤，对阵飓风队时退场",
+    "url": "https://reut.rs/3WdO3gq",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "堪萨斯城竞技通过与多伦多FC交易获得国际球员名额",
-    "url": "https://reut.rs/4k3TNCE",
+    "title": "为了钢人队的“最大利益”，迈克·麦卡锡不会放弃战术指挥权",
+    "url": "https://reut.rs/4g1VXjz",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "海豚队四分卫马利克·威利斯需要接受手术，本赛季可能报销",
-    "url": "https://reut.rs/4an1q14",
+    "title": "中国表示反对美国针对古巴采取的行动",
+    "url": "https://reut.rs/4fV2Lj1",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "关于比尔队外接手 DJ Moore 和近端锋 Dalton Kincaid 伤情的“全是好消息”",
-    "url": "https://reut.rs/4fYFZqr",
+    "title": "特朗普有关台湾的言论引发对美国政策转变的担忧",
+    "url": "https://reut.rs/4B9lcsP",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "宾夕法尼亚州卫生部门称，该州今年麻疹病例升至2,040例",
-    "url": "https://reut.rs/4lAkBeW",
+    "title": "蚂蚁集团创立的人工智能公司 RobbyAnt 在一轮融资中筹集8.4亿美元",
+    "url": "https://reut.rs/3YaCiI8",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "马克龙称美国对古巴的打击违反国际法",
-    "url": "https://reut.rs/4B8LtHA",
+    "title": "对佛罗里达州致命大规模持刀袭击事件的调查揭示其家庭暴力史",
+    "url": "https://reut.rs/4kaayL1",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国已做好应对古巴报复的准备，但报复始终没有发生",
-    "url": "https://reut.rs/4C0kZbx",
+    "title": "特朗普对古巴的指控重提冷战时期针对民权团体的指责",
+    "url": "https://reut.rs/4g05rvO",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "报道称：布朗队防守截锋 Maliek Collins 跟腱撕裂，赛季报销",
-    "url": "https://reut.rs/3WcDpX3",
+    "title": "霍尔木兹袭击加剧供应担忧，油价小幅上涨",
+    "url": "https://reut.rs/4C2BTX3",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "巴西财政部预计债务占GDP比率将持续上升至2031年",
-    "url": "https://reut.rs/4ATjdrD",
+    "title": "投资者等待美联储会议纪要寻找利率线索，金价小幅走高",
+    "url": "https://reut.rs/4uuhQht",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "南非英雄贝丁汉姆曾以为自己的测试赛生涯已经结束",
-    "url": "https://reut.rs/4mbjZwf",
+    "title": "受古巴紧张局势将很快缓和的希望提振，亚洲股市上涨",
+    "url": "https://reut.rs/4lv4mQd",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "迈克·弗拉贝尔：四分卫德雷克·梅耶本周不会参加训练",
-    "url": "https://reut.rs/4DopTQU",
+    "title": "胡塞武装控制的萨巴通讯社称，沙特据报空袭也门摩卡，造成10多人死亡",
+    "url": "https://reut.rs/3YuQifW",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "美国袭击古巴一处军事设施；官员4月称该设施生产节能炉具并建造码头",
-    "url": "https://reut.rs/4BPqqdc",
+    "title": "英国监管机构提醒消费者不要向 AI 代理提供银行信息",
+    "url": "https://reut.rs/4md1fMZ",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "古巴总统迪亚斯-卡内尔称，美国政府意图“消灭”古巴",
-    "url": "https://reut.rs/4BV822q",
+    "title": "比尔·盖茨新成立的非营利组织在2025年收到100亿美元捐款",
+    "url": "https://reut.rs/4BkJ6kY",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "印度棋手 Venkatesh 力压 Carlsen 夺得世界快棋冠军",
-    "url": "https://reut.rs/3W9gmfK",
+    "title": "数千名古巴人在哈瓦那游行，反对美国袭击",
+    "url": "https://reut.rs/4B4rb1W",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "报道称：老鹰队线卫 Jeremiah Trotter Jr. 前十字韧带撕裂，赛季报销",
-    "url": "https://reut.rs/4m9mgbl",
+    "title": "美国法官关闭因与SEC和解而设立的马斯克、特斯拉基金",
+    "url": "https://reut.rs/3Wiqxik",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "Jerry Jones承诺Cowboys将迎来变革",
-    "url": "https://reut.rs/4BV2k0u",
+    "title": "检方称，俄罗斯喷气式无人机在乌克兰哈尔科夫州造成四人死亡",
+    "url": "https://reut.rs/4k9ZPAf",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "泰格·伍兹瞄准回归大满贯，备战2027赛季",
-    "url": "https://reut.rs/4BfbkxS",
+    "title": "美国议员和专家质疑特朗普关于古巴构成“致命威胁”的说法",
+    "url": "https://reut.rs/4Dnjl5b",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "距离1000球还差8球，C罗感受到了压力",
-    "url": "https://reut.rs/4kD2aoI",
+    "title": "解读：美国袭击古巴是否合法？",
+    "url": "https://reut.rs/4BXOBWS",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "近期发生安全漏洞后，印度要求国有银行审查网络安全准备情况",
-    "url": "https://reut.rs/4ARchvd",
+    "title": "美国发动打击、古巴领空禁令引发对地区航班延误的担忧",
+    "url": "https://reut.rs/4lzU5SU",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "跳台滑雪——Kvandal击败Prevc，赢得首届女子四山赛事",
-    "url": "https://reut.rs/4DGrlhZ",
+    "title": "实时：古巴遭袭后，特朗普暗示将采取进一步军事行动，哈瓦那谴责美国袭击",
+    "url": "https://reut.rs/4fSnzYw",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "消息人士称，TIM放弃对意大利申办欧盟支持的AI超级工厂进行董事会审议",
-    "url": "https://reut.rs/3Y2pRy4",
+    "title": "美国封锁令古巴革命一代濒临崩溃",
+    "url": "https://reut.rs/4BYQWRr",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普政府请求最高法院允许对无家可归者项目进行改革",
-    "url": "https://reut.rs/3Y52nID",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "马林鱼队投手新秀佩德罗·蒙特罗在车祸中遇难",
-    "url": "https://reut.rs/4lzRxUF",
+    "title": "UKMTO称，两艘油轮在途经霍尔木兹海峡时于阿曼附近遭弹丸袭击",
+    "url": "https://reut.rs/4lT42Lp",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5664,92 +5394,116 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
-    "url": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism",
+    "title": "普京就俄罗斯导弹侵入芬兰领空一事向芬兰“道歉” - DW.com",
+    "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "伯纳姆承诺加快将被冻结的俄罗斯资产移交给基辅的工作 - The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "title": "泰国最高法院暂停25名参议员职务，原因是他们涉嫌在2024年参议院选举中操纵投票 - AP News",
+    "url": "https://apnews.com/article/thailand-politics-parliament-senators-election-85fe95fa68e7f0799c2844f66027fca1",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "尽管因10月7日事件与以色列关系破裂，联合国近东救济工程处加沙主任仍寻求恢复关系 - The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-919430",
+    "title": "官员称，利雅得两名女性被拦截胡塞武装导弹的碎片击中身亡 - BBC",
+    "url": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "金正恩的十几岁女儿穿了被禁的奢侈滑雪装备吗？ - The Cut",
-    "url": "https://www.thecut.com/article/did-kim-jong-uns-teen-daughter-wear-banned-luxury-ski-gear.html",
+    "title": "俄罗斯油轮在英国海底电缆附近滞留数日，欧洲五天内第二次拉响海底警报 - Euromaidan Press",
+    "url": "https://euromaidanpress.com/2026/12/28/russian-tankers-go-nowhere-for-days-near-a-cable-to-britain-and-europe-learns-of-its-second-undersea-alarm-in-five-days/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "乌克兰导弹袭击斯摩棱斯克航空工厂，该厂生产Kh-101和Kh-59导弹 - Мілітарний",
-    "url": "https://militarnyi.com/en/news/ukrainian-missiles-strike-smolensk-aviation-plant-producing-kh-101-and-kh-59-missiles/",
+    "title": "你不是多心——有毒的朋友和家人确实会让你衰老得更快 - BBC",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjhCZWFBM0VtQVhVSXVfY2JrMFFtUHA2OGsyVzVIa2U3QWFNcTl6QVkyekEtTnlEQ3Z5ampGWV9leHpqb0NVZVI1SkxPMVVXLTBLS0ZlX0JZUUw0aUEySjk2TjVRaFZ5bDI1S0dUWHUwVkRKdExxdjNkY1I5cGtXVW9tTHdjZTZmMlNjLXJB?oc=5",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "厌倦了无休止地刷负面新闻？试试这些应用 - TechCrunch",
-    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+    "title": "利库德集团议员什洛莫·卡希提议在以色列全国范围内禁止销售和进口猪肉 - The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-919631",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "克里姆林宫对乌克兰的战争蔓延至边境之外 - Financial Times",
-    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+    "title": "日本政客2020年穿胸罩抗议政府支出，如今穿着胸罩摆拍以争取年轻选民 - International Business Times UK",
+    "url": "https://www.ibtimes.co.uk/japanese-politician-kana-shindo-magazine-feature-1841444",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "安迪·伯纳姆：我们的2027年决心必须是解冻俄罗斯数十亿资金 - The Times",
-    "url": "https://www.thetimes.com/uk/defence/article/andy-burnham-frozen-russia-assets-ukraine-war-tv72lktx6",
+    "title": "内塔尼亚胡拒绝搬离国有总理官邸 - Haaretz",
+    "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/netanyahu-refuses-to-vacate-state-owned-prime-ministers-residence/000001a2-be0c-d02c-affb-bf0e918e0000",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "这4种荒唐的旅行趋势，或许真的能让你的下一次假期更美好 - Fodors Travel Guide",
-    "url": "https://www.fodors.com/news/photos/4-new-travel-trends-for-2027-that-we-actually-want-to-try",
+    "title": "98岁时，他做了25个俯卧撑，创下世界纪录 - The Washington Post",
+    "url": "https://www.washingtonpost.com/lifestyle/2026/12/28/98-he-set-world-record-by-doing-25-push-ups/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "德国：勒沃库森一栋公寓楼部分坍塌，造成2人死亡、多人失踪 - DW.com",
-    "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577",
+    "title": "Reb Shimon Naftalis，84岁，已故 - COLlive",
+    "url": "https://collive.com/reb-shimon-naftalis-84-obm/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "佛罗里达州共和党官员因在特朗普打击古巴之际威胁英国，被斥为“无知” - The Independent",
-    "url": "https://www.independent.co.uk/news/world/americas/us-politics/florida-republican-cuba-uk-islands-b3109187.html",
+    "title": "评论：特朗普轰炸古巴，彻底葬送了鲁比奥的总统梦 - Los Angeles Times",
+    "url": "https://www.latimes.com/california/story/2026-12-28/marco-rubio-cuba-bombing-presidential-hopes",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特拉维夫法院在 Bezeq 公司欺诈案中判 Shaul Elovitch 两项罪名不成立 - The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919575",
+    "title": "总参谋部：乌克兰袭击索契附近的俄罗斯铠甲-S2系统及被占领顿涅茨克的沙赫德无人机港 - Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94122",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "25名现任参议员因参议院串通案被停职 - Thai PBS World",
-    "url": "https://www.thaipbsworld.com/politics/574920",
+    "title": "哥伦比亚调查古巴可能与恐怖主义无人机袭击有关 - ColombiaOne.com",
+    "url": "https://colombiaone.com/2026/12/28/colombia-drone-attacks-possible-cuba-link/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "特朗普在南美的右翼盟友遭遇不满浪潮 - WSJ",
-    "url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
+    "title": "俄罗斯对乌克兰造成2200亿美元损失 - New York Post",
+    "url": "https://nypost.com/2026/12/28/world-news/russia-inflicts-220-billion-in-damages-on-ukraine/",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "墨西哥城时尚街区发生暴力驱逐事件，多个家庭无家可归，难过节 - AP News",
-    "url": "https://apnews.com/article/mexico-city-housing-crisis-evictions-477d6518e714eb510d6bf17d8e2d3651",
+    "title": "谢赫·哈西娜预计回国前，孟加拉国发生致命骚乱 - Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "特朗普2026年下令在8个国家发动袭击，超过奥巴马任内7个国家的峰值 - Military.com",
+    "url": "https://www.military.com/trump-ordered-strikes-in-8-countries-in-2026-more-than-obamas-peak-of-7",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "特朗普称“我们还没结束”后，古巴总统表示该国不会受威胁而与美国谈判——实时报道 - The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "德国新闻：2026年武器出口创历史新高 - DW.com",
+    "url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "“一场巨大的赌注”：Rubio 在古巴问题上押下政治赌注politi.co/4uqtWIE",
+    "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5786,12 +5540,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "古巴遭“愚蠢且非法”打击后，民主党人誓言遏制特朗普politi.co/4BdV4x4",
     "url": "https://www.politico.com/news/2026/12/28/cuba-democrats-trump-impeachment-01228397",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Coons要求Rubio于1月下旬向国会作证politi.co/4kDe6Xz",
-    "url": "https://www.politico.com/live-updates/2026/12/28/congress/marco-rubio-congress-testify-senate-01228452",
     "type": "News",
     "source": "Buzzing"
   },
@@ -5888,12 +5636,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "议员警告特朗普政府不要对古巴进行军事干预politi.co/3XJxTvL",
     "url": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "以色列袭击真主党军事官员，这是数月来首次在黎巴嫩首都附近发动袭击politi.co/4Dgk4VD",
-    "url": "https://www.politico.com/news/2026/12/26/israel-targets-hezbollah-military-official-the-first-strike-near-lebanese-capital-in-months-01228101",
     "type": "News",
     "source": "Buzzing"
   },
@@ -6042,6 +5784,24 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "AI模型提升蝗灾预警能力",
+    "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "有序金纳米粒子将光学增强扩展到孤立热点之外",
+    "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "英仙座双星团终究并非真正的双星系统",
+    "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "融合风暴移动信息与深度学习，提升易发生洪水流域的短期降雨预报",
     "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
     "type": "News",
@@ -6164,24 +5924,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "可插入膜的肽：操控质膜脂质不对称性的工具",
     "url": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "新研究揭示呼肠孤病毒如何劫持宿主自噬机制，瓦解抗病毒应激颗粒",
-    "url": "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "将实验室培育的3D组织成像数据与其力学特性关联起来",
-    "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "新技术使肠道细菌能够将环境变化记录在其DNA中",
-    "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
     "type": "News",
     "source": "Buzzing"
   },
@@ -6330,6 +6072,126 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
+    "title": "Ask HN: 我可以使用 AI 自动爬取并翻译吗？",
+    "url": "https://news.ycombinator.com/item?id=51099120",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Tell HN: AI的诞生是人类历史上最重要的时刻之一",
+    "url": "https://news.ycombinator.com/item?id=51098941",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 为什么我的 Show HN 帖子被自动删除了？",
+    "url": "https://news.ycombinator.com/item?id=51098933",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "我开发了 18 款应用，却不知道该拿它们怎么办",
+    "url": "https://news.ycombinator.com/item?id=51098915",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 如何通过 Meta L1 支持？",
+    "url": "https://news.ycombinator.com/item?id=51098909",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 反 Anthropic 的情绪是人为制造的吗？",
+    "url": "https://news.ycombinator.com/item?id=51098158",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 深入讨论的在线空间",
+    "url": "https://news.ycombinator.com/item?id=51098067",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: AI “AI 正向”——一个用来骄傲地表明使用了 AI 的徽章/品牌：你怎么看？",
+    "url": "https://news.ycombinator.com/item?id=51097872",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "这全都是心理战",
+    "url": "https://news.ycombinator.com/item?id=51097306",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 适合博客的、还算用户友好的静态站点工具？",
+    "url": "https://news.ycombinator.com/item?id=51097276",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 你在 2018 年的开发者生活是什么样的？",
+    "url": "https://news.ycombinator.com/item?id=51097235",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "还有人觉得 HN 对 AI 的讨论不够重视吗？",
+    "url": "https://news.ycombinator.com/item?id=51096487",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 如何阻止神经语",
+    "url": "https://news.ycombinator.com/item?id=51096438",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: OpenAI Sol 6.2（codex）拒绝处理日常数据库任务。正常吗？",
+    "url": "https://news.ycombinator.com/item?id=51096102",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "撞上护栏——已提交拒付申请",
+    "url": "https://news.ycombinator.com/item?id=51095831",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "我充满活力",
+    "url": "https://news.ycombinator.com/item?id=51095705",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Vibed Software – 需要反馈",
+    "url": "https://news.ycombinator.com/item?id=51095644",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Y Combinator 是否与 OpenAI 过于接近？",
+    "url": "https://news.ycombinator.com/item?id=51095487",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Nvidia表示，2万亿参数的Nemotron AI模型正在开发中，计划于2027年推出",
+    "url": "https://news.ycombinator.com/item?id=51095428",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "Ask HN: 有哪些工具有助于编写 AI 提示词？",
+    "url": "https://news.ycombinator.com/item?id=51095093",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
     "title": "Ask HN: 自托管的 Google Workspace 邮箱",
     "url": "https://news.ycombinator.com/item?id=51094500",
     "type": "News",
@@ -6354,116 +6216,8 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "Ask HN: 生物学领域的人最不了解 AI 的是什么？",
-    "url": "https://news.ycombinator.com/item?id=51093231",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Tell HN: 阅读更多“菜鸟”故事和评论",
-    "url": "https://news.ycombinator.com/item?id=51093184",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "跨平台美国股票永续合约交易终端？",
-    "url": "https://news.ycombinator.com/item?id=51092969",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 为什么 Hacker News 中的链接不会在新标签页中打开？",
-    "url": "https://news.ycombinator.com/item?id=51092524",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 我应该买什么硬件，才能在本地运行性能出色的语言模型？",
-    "url": "https://news.ycombinator.com/item?id=51091828",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 哪款 Microsoft 产品最难替代？",
-    "url": "https://news.ycombinator.com/item?id=51091609",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 我的雇主害我被误诊为精神分裂症",
-    "url": "https://news.ycombinator.com/item?id=51091364",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 现在编程测试要求完全磁盘访问权限算正常吗？",
-    "url": "https://news.ycombinator.com/item?id=51090202",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 你的客户是否在以你意想不到的方式使用 AI？",
-    "url": "https://news.ycombinator.com/item?id=51090867",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 这个圣诞节你试用并爱上了什么工具？",
-    "url": "https://news.ycombinator.com/item?id=51090453",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "SHaaS（屎即服务）",
-    "url": "https://news.ycombinator.com/item?id=51090146",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 你发现了哪些重要基础设施，竟然无人建设？",
-    "url": "https://news.ycombinator.com/item?id=51089989",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "悲观主义比 AI 更让人疲惫",
-    "url": "https://news.ycombinator.com/item?id=51089986",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "伊利保险遭网络攻击",
-    "url": "https://news.ycombinator.com/item?id=51089923",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Rant HN：这家盯上你汽车的公司",
-    "url": "https://news.ycombinator.com/item?id=51089830",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 你的低 AI/无 AI 副业项目有哪些？",
-    "url": "https://news.ycombinator.com/item?id=51089024",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 你对软件工程的未来持怎样的乐观看法？",
-    "url": "https://news.ycombinator.com/item?id=51088098",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "Ask HN: 你的 AI 信念背后蕴含着怎样的形而上学世界观？",
-    "url": "https://news.ycombinator.com/item?id=51088022",
-    "type": "News",
-    "source": "Buzzing"
-  },
-  {
-    "title": "JOMO：错过的快乐",
-    "url": "https://news.ycombinator.com/item?id=51087820",
+    "title": "被低估的奢侈：拥有思考的时间",
+    "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
     "type": "News",
     "source": "Buzzing"
   },
@@ -6606,50 +6360,62 @@ window.NEWSFLOW_NEWS = [
     "source": "Buzzing"
   },
   {
-    "title": "我累坏了。",
-    "url": "https://dev.to/eayurt/im-exhausted-1gj6",
+    "title": "路透社调查：韩国12月出口预计增长87.9%，芯片热潮持续",
+    "url": "https://reut.rs/3Wa0SIB",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "报道称：掘金队在DeMar DeRozan效力26场后将其裁掉",
-    "url": "https://reut.rs/4mcvOlT",
+    "title": "Smith和Green奋力追赶，在第三场测试赛中抹平新西兰的领先优势",
+    "url": "https://reut.rs/3Y7Yz9w",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "泰格·伍兹回避有关里维埃拉的问题；Genesis赛事会改到PGA National举行吗？",
-    "url": "https://reut.rs/3Y5yzeX",
+    "title": "据银行家称，印度联合银行计划发行10亿美元基础设施债券",
+    "url": "https://reut.rs/4C0mSoA",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "距离1000粒进球仅差8球，C罗感受到了压力",
-    "url": "https://reut.rs/4mc5Ajr",
+    "title": "香港房价11月连续第二个月回落",
+    "url": "https://reut.rs/4BQ6bMu",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "杰里·琼斯承诺牛仔队将迎来变革",
-    "url": "https://reut.rs/4B3TJZn",
+    "title": "马来西亚安瓦尔撤换艾哈迈德·扎希德的副总理职务，向其提供新职位",
+    "url": "https://reut.rs/4gs7Y1W",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "南非英雄贝丁汉姆曾以为自己的测试赛生涯已经结束",
-    "url": "https://reut.rs/3VWCRVo",
+    "title": "年末美元买盘或令卢比跌势加深，油价成焦点",
+    "url": "https://reut.rs/4lAMlA6",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "泰格·伍兹有望重返大满贯赛，瞄准2027赛季",
-    "url": "https://reut.rs/4gsSCKy",
+    "title": "霍尔木兹袭击推高油价，印度股市开盘料表现平淡",
+    "url": "https://reut.rs/4C2DZWV",
     "type": "News",
     "source": "Buzzing"
   },
   {
-    "title": "监管机构邮件显示，除非治理纠纷得到解决，否则塔塔信托将面临法律诉讼",
-    "url": "https://reut.rs/4k61gje",
+    "title": "勇士球星斯蒂芬·库里右膝骨挫伤，状态每日评估",
+    "url": "https://reut.rs/4khv0tH",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "中国芯片设计公司Alkaidsemi和电池材料制造商Kunlun在香港上市首日上涨",
+    "url": "https://reut.rs/4BSQSCx",
+    "type": "News",
+    "source": "Buzzing"
+  },
+  {
+    "title": "对古巴的袭击提振避险需求，美元保持坚挺，日元持续低迷",
+    "url": "https://reut.rs/4kjZds6",
     "type": "News",
     "source": "Buzzing"
   },
@@ -6918,6 +6684,18 @@ window.NEWSFLOW_NEWS = [
     "source": "Pacific Standard"
   },
   {
+    "title": "Remember the Maine",
+    "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
+    "type": "News",
+    "source": "The Atlantic"
+  },
+  {
+    "title": "The Hottest Book to Carry Around in 2027",
+    "url": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
+    "type": "News",
+    "source": "The Atlantic"
+  },
+  {
     "title": "Trump’s One Moment of Inadvertent Candor",
     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/?utm_source=feed",
     "type": "News",
@@ -7052,18 +6830,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "Your AI Agent Isn’t Working for You",
     "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed",
-    "type": "News",
-    "source": "The Atlantic"
-  },
-  {
-    "title": "A Starburst Galaxy",
-    "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
-    "type": "News",
-    "source": "The Atlantic"
-  },
-  {
-    "title": "The Most Memorable Advice of 2026",
-    "url": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
     "type": "News",
     "source": "The Atlantic"
   },
@@ -7410,14 +7176,14 @@ window.NEWSFLOW_NEWS = [
     "source": "LiveScience.com"
   },
   {
-    "title": "5 things you need to know before buying a smart telescope",
-    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
     "type": "Science",
     "source": "LiveScience.com"
   },
   {
-    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+    "title": "5 things you need to know before buying a smart telescope",
+    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
     "type": "Science",
     "source": "LiveScience.com"
   },
@@ -7482,14 +7248,14 @@ window.NEWSFLOW_NEWS = [
     "source": "LiveScience.com"
   },
   {
-    "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-    "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+    "title": "Can we mine Earth's hydrogen?",
+    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
     "type": "Science",
     "source": "LiveScience.com"
   },
   {
-    "title": "Can we mine Earth's hydrogen?",
-    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+    "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+    "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
     "type": "Science",
     "source": "LiveScience.com"
   },
@@ -7916,12 +7682,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "The parent’s guide to blocking content on Netflix",
     "url": "https://www.popsci.com/diy/how-to-block-content-protect-kids-netflix-tech-tips/",
-    "type": "Science",
-    "source": "Popular Science"
-  },
-  {
-    "title": "35 things to buy with your FSA money before it expires",
-    "url": "https://www.popsci.com/gear/how-to-spend-unused-fsa-funds-before-they-expire/",
     "type": "Science",
     "source": "Popular Science"
   },
@@ -8374,6 +8134,12 @@ window.NEWSFLOW_NEWS = [
     "url": "https://time.com/article/2026/12/23/werwulf-movie-review/",
     "type": "TIME",
     "source": "Top Stories"
+  },
+  {
+    "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+    "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+    "type": "Technology",
+    "source": "9to5Mac"
   },
   {
     "title": "My MX Master 4 is even better now with this TextSniper shortcut",
@@ -8970,12 +8736,6 @@ window.NEWSFLOW_NEWS = [
     "source": "9to5Mac"
   },
   {
-    "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-    "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-    "type": "Technology",
-    "source": "9to5Mac"
-  },
-  {
     "title": "Meet Kat Abu, The TikToker Mocking Fox News “Just For Funsies”",
     "url": "https://www.buzzfeednews.com/article/ellievhall/katherine-abughazaleh-kat-abu-tucker-carlson-fox-news-critic",
     "type": "Technology",
@@ -9366,20 +9126,44 @@ window.NEWSFLOW_NEWS = [
     "source": "O'Reilly Radar"
   },
   {
-    "title": "边学习边闲侃（65）",
-    "url": "https://www.jianshu.com/p/96a0e11f870b",
+    "title": "第十六周：从流浪者到观光者",
+    "url": "https://www.jianshu.com/p/ee9d8a48fdba",
     "type": "其它",
     "source": "简书"
   },
   {
-    "title": "开启健康生活方式",
-    "url": "https://www.jianshu.com/p/dc629f0855cb",
+    "title": "JAVA基础语法与Spring笔记",
+    "url": "https://www.jianshu.com/p/bbafdda5771f",
     "type": "其它",
     "source": "简书"
   },
   {
-    "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
-    "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+    "title": "脑迹心艺，第一部，第一百六十九章，A楼",
+    "url": "https://www.jianshu.com/p/2826147e7529",
+    "type": "其它",
+    "source": "简书"
+  },
+  {
+    "title": "Java数组",
+    "url": "https://www.jianshu.com/p/cd08be767793",
+    "type": "其它",
+    "source": "简书"
+  },
+  {
+    "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+    "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss",
+    "type": "外媒",
+    "source": "BBC 中国"
+  },
+  {
+    "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+    "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+    "type": "外媒",
+    "source": "BBC 中国"
+  },
+  {
+    "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+    "url": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
     "type": "外媒",
     "source": "BBC 中国"
   },
@@ -9390,50 +9174,38 @@ window.NEWSFLOW_NEWS = [
     "source": "BBC 中国"
   },
   {
-    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
-    "url": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
-    "type": "外媒",
-    "source": "BBC 中国"
-  },
-  {
     "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
     "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
     "type": "外媒",
     "source": "BBC 中国"
   },
   {
-    "title": "可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？",
-    "url": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&at_campaign=rss",
+    "title": "关于美国对古巴的军事打击，你需要了解些什么",
+    "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS",
     "type": "外媒",
-    "source": "BBC 中国"
+    "source": "纽约时报"
+  },
+  {
+    "title": "美国是如何试图推翻古巴政府的",
+    "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/?utm_source=RSS",
+    "type": "外媒",
+    "source": "纽约时报"
+  },
+  {
+    "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+    "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+    "type": "外媒",
+    "source": "纽约时报"
+  },
+  {
+    "title": "新加坡检方对Megaspeed提起刑事诉讼",
+    "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/?utm_source=RSS",
+    "type": "外媒",
+    "source": "纽约时报"
   },
   {
     "title": "这是梁杰财故事中让我久久无法释怀的部分",
     "url": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=RSS",
-    "type": "外媒",
-    "source": "纽约时报"
-  },
-  {
-    "title": "特朗普称美国已对古巴发动军事打击",
-    "url": "https://cn.nytimes.com/world/20261228/heres-the-latest/?utm_source=RSS",
-    "type": "外媒",
-    "source": "纽约时报"
-  },
-  {
-    "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
-    "url": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/?utm_source=RSS",
-    "type": "外媒",
-    "source": "纽约时报"
-  },
-  {
-    "title": "间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
-    "url": "https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/?utm_source=RSS",
-    "type": "外媒",
-    "source": "纽约时报"
-  },
-  {
-    "title": "音乐剧《汉密尔顿》中国巡演未获批",
-    "url": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/?utm_source=RSS",
     "type": "外媒",
     "source": "纽约时报"
   },
@@ -9888,6 +9660,18 @@ window.NEWSFLOW_NEWS = [
     "source": "人人都是产品经理"
   },
   {
+    "title": "倒计时3天！",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5+%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81",
+    "type": "微信公众号",
+    "source": "人民日报"
+  },
+  {
+    "title": "来了！新闻早班车",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5+%E6%9D%A5%E4%BA%86%EF%BC%81%E6%96%B0%E9%97%BB%E6%97%A9%E7%8F%AD%E8%BD%A6",
+    "type": "微信公众号",
+    "source": "人民日报"
+  },
+  {
     "title": "古巴宣布与美国断交",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5+%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
     "type": "微信公众号",
@@ -9906,16 +9690,16 @@ window.NEWSFLOW_NEWS = [
     "source": "人民日报"
   },
   {
-    "title": "中方敦促美方立即停止对古巴的军事行动！",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5+%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%EF%BC%81",
+    "title": "为什么保护“老药方”，要专门立一部法？",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E7%BD%91+%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BF%9D%E6%8A%A4%E2%80%9C%E8%80%81%E8%8D%AF%E6%96%B9%E2%80%9D%EF%BC%8C%E8%A6%81%E4%B8%93%E9%97%A8%E7%AB%8B%E4%B8%80%E9%83%A8%E6%B3%95%EF%BC%9F",
     "type": "微信公众号",
-    "source": "人民日报"
+    "source": "人民网"
   },
   {
-    "title": "中央军委发出通知 部署军队出席党的二十一大代表选举工作",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5+%E4%B8%AD%E5%A4%AE%E5%86%9B%E5%A7%94%E5%8F%91%E5%87%BA%E9%80%9A%E7%9F%A5%20%E9%83%A8%E7%BD%B2%E5%86%9B%E9%98%9F%E5%87%BA%E5%B8%AD%E5%85%9A%E7%9A%84%E4%BA%8C%E5%8D%81%E4%B8%80%E5%A4%A7%E4%BB%A3%E8%A1%A8%E9%80%89%E4%B8%BE%E5%B7%A5%E4%BD%9C",
+    "title": "家里有这种插排的，赶紧扔！",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E7%BD%91+%E5%AE%B6%E9%87%8C%E6%9C%89%E8%BF%99%E7%A7%8D%E6%8F%92%E6%8E%92%E7%9A%84%EF%BC%8C%E8%B5%B6%E7%B4%A7%E6%89%94%EF%BC%81",
     "type": "微信公众号",
-    "source": "人民日报"
+    "source": "人民网"
   },
   {
     "title": "一炉暖意，半日清欢",
@@ -9932,18 +9716,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "中国公民近期暂勿前往！外交部紧急提醒",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E7%BD%91+%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%BF%91%E6%9C%9F%E6%9A%82%E5%8B%BF%E5%89%8D%E5%BE%80%EF%BC%81%E5%A4%96%E4%BA%A4%E9%83%A8%E7%B4%A7%E6%80%A5%E6%8F%90%E9%86%92",
-    "type": "微信公众号",
-    "source": "人民网"
-  },
-  {
-    "title": "美国对古巴发动打击，中方回应",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E7%BD%91+%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E6%89%93%E5%87%BB%EF%BC%8C%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94",
-    "type": "微信公众号",
-    "source": "人民网"
-  },
-  {
-    "title": "中央军委发出通知 部署军队出席党的二十一大代表选举工作",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E4%BA%BA%E6%B0%91%E7%BD%91+%E4%B8%AD%E5%A4%AE%E5%86%9B%E5%A7%94%E5%8F%91%E5%87%BA%E9%80%9A%E7%9F%A5%20%E9%83%A8%E7%BD%B2%E5%86%9B%E9%98%9F%E5%87%BA%E5%B8%AD%E5%85%9A%E7%9A%84%E4%BA%8C%E5%8D%81%E4%B8%80%E5%A4%A7%E4%BB%A3%E8%A1%A8%E9%80%89%E4%B8%BE%E5%B7%A5%E4%BD%9C",
     "type": "微信公众号",
     "source": "人民网"
   },
@@ -10332,32 +10104,32 @@ window.NEWSFLOW_NEWS = [
     "source": "历史研习社"
   },
   {
-    "title": "特朗普：对古巴军事行动目标达成",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9B%AE%E6%A0%87%E8%BE%BE%E6%88%90",
+    "title": "应中俄要求，安理会将召开紧急会议",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%EF%BC%8C%E5%AE%89%E7%90%86%E4%BC%9A%E5%B0%86%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
     "type": "微信公众号",
     "source": "参考消息"
   },
   {
-    "title": "巴西、墨西哥、伊朗、南非、法国、西班牙、德国、意大利、葡萄牙、俄罗斯、联合国，公开谴责美国",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%B7%B4%E8%A5%BF%E3%80%81%E5%A2%A8%E8%A5%BF%E5%93%A5%E3%80%81%E4%BC%8A%E6%9C%97%E3%80%81%E5%8D%97%E9%9D%9E%E3%80%81%E6%B3%95%E5%9B%BD%E3%80%81%E8%A5%BF%E7%8F%AD%E7%89%99%E3%80%81%E5%BE%B7%E5%9B%BD%E3%80%81%E6%84%8F%E5%A4%A7%E5%88%A9%E3%80%81%E8%91%A1%E8%90%84%E7%89%99%E3%80%81%E4%BF%84%E7%BD%97%E6%96%AF%E3%80%81%E8%81%94%E5%90%88%E5%9B%BD%EF%BC%8C%E5%85%AC%E5%BC%80%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD",
+    "title": "普京致歉",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E6%99%AE%E4%BA%AC%E8%87%B4%E6%AD%89",
     "type": "微信公众号",
     "source": "参考消息"
   },
   {
-    "title": "觉得马上要感冒了，这几招或真能“压一压”！",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E8%A7%89%E5%BE%97%E9%A9%AC%E4%B8%8A%E8%A6%81%E6%84%9F%E5%86%92%E4%BA%86%EF%BC%8C%E8%BF%99%E5%87%A0%E6%8B%9B%E6%88%96%E7%9C%9F%E8%83%BD%E2%80%9C%E5%8E%8B%E4%B8%80%E5%8E%8B%E2%80%9D%EF%BC%81",
+    "title": "古特雷斯发声",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%8F%91%E5%A3%B0",
     "type": "微信公众号",
     "source": "参考消息"
   },
   {
-    "title": "古巴否认与美国进行任何谈判",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4",
+    "title": "美国对古巴动武，最新消息汇总",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6%EF%BC%8C%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%E6%B1%87%E6%80%BB",
     "type": "微信公众号",
     "source": "参考消息"
   },
   {
-    "title": "特朗普发声",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E5%A3%B0",
+    "title": "一夜过去，美国对古巴军事打击最新动态→",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB%E6%9C%80%E6%96%B0%E5%8A%A8%E6%80%81%E2%86%92",
     "type": "微信公众号",
     "source": "参考消息"
   },
@@ -10452,32 +10224,32 @@ window.NEWSFLOW_NEWS = [
     "source": "地球知识局"
   },
   {
+    "title": "冲上热搜！严重或引发胃癌，这些习惯赶快改",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E5%86%B2%E4%B8%8A%E7%83%AD%E6%90%9C%EF%BC%81%E4%B8%A5%E9%87%8D%E6%88%96%E5%BC%95%E5%8F%91%E8%83%83%E7%99%8C%EF%BC%8C%E8%BF%99%E4%BA%9B%E4%B9%A0%E6%83%AF%E8%B5%B6%E5%BF%AB%E6%94%B9",
+    "type": "微信公众号",
+    "source": "央视财经"
+  },
+  {
+    "title": "成交额暴增超2500%！这门老手艺，火爆出圈",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E6%88%90%E4%BA%A4%E9%A2%9D%E6%9A%B4%E5%A2%9E%E8%B6%852500%25%EF%BC%81%E8%BF%99%E9%97%A8%E8%80%81%E6%89%8B%E8%89%BA%EF%BC%8C%E7%81%AB%E7%88%86%E5%87%BA%E5%9C%88",
+    "type": "微信公众号",
+    "source": "央视财经"
+  },
+  {
+    "title": "校门口拉横幅侮辱学生家长！警方披露新型黑恶犯罪",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E6%A0%A1%E9%97%A8%E5%8F%A3%E6%8B%89%E6%A8%AA%E5%B9%85%E4%BE%AE%E8%BE%B1%E5%AD%A6%E7%94%9F%E5%AE%B6%E9%95%BF%EF%BC%81%E8%AD%A6%E6%96%B9%E6%8A%AB%E9%9C%B2%E6%96%B0%E5%9E%8B%E9%BB%91%E6%81%B6%E7%8A%AF%E7%BD%AA",
+    "type": "微信公众号",
+    "source": "央视财经"
+  },
+  {
+    "title": "伊朗、巴西、法国、西班牙、德国等国，公开谴责",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E4%BC%8A%E6%9C%97%E3%80%81%E5%B7%B4%E8%A5%BF%E3%80%81%E6%B3%95%E5%9B%BD%E3%80%81%E8%A5%BF%E7%8F%AD%E7%89%99%E3%80%81%E5%BE%B7%E5%9B%BD%E7%AD%89%E5%9B%BD%EF%BC%8C%E5%85%AC%E5%BC%80%E8%B0%B4%E8%B4%A3",
+    "type": "微信公众号",
+    "source": "央视财经"
+  },
+  {
     "title": "声音也能作画了！AI如何让舞台“听懂”表演者？揭秘→",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E5%A3%B0%E9%9F%B3%E4%B9%9F%E8%83%BD%E4%BD%9C%E7%94%BB%E4%BA%86%EF%BC%81AI%E5%A6%82%E4%BD%95%E8%AE%A9%E8%88%9E%E5%8F%B0%E2%80%9C%E5%90%AC%E6%87%82%E2%80%9D%E8%A1%A8%E6%BC%94%E8%80%85%EF%BC%9F%E6%8F%AD%E7%A7%98%E2%86%92",
-    "type": "微信公众号",
-    "source": "央视财经"
-  },
-  {
-    "title": "明年起实施！国务院关税税则委员会发布→",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E6%98%8E%E5%B9%B4%E8%B5%B7%E5%AE%9E%E6%96%BD%EF%BC%81%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E7%A8%8E%E7%A8%8E%E5%88%99%E5%A7%94%E5%91%98%E4%BC%9A%E5%8F%91%E5%B8%83%E2%86%92",
-    "type": "微信公众号",
-    "source": "央视财经"
-  },
-  {
-    "title": "古巴宣布与美国断交",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
-    "type": "微信公众号",
-    "source": "央视财经"
-  },
-  {
-    "title": "中国公民近期暂勿前往！外交部紧急提醒",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%BF%91%E6%9C%9F%E6%9A%82%E5%8B%BF%E5%89%8D%E5%BE%80%EF%BC%81%E5%A4%96%E4%BA%A4%E9%83%A8%E7%B4%A7%E6%80%A5%E6%8F%90%E9%86%92",
-    "type": "微信公众号",
-    "source": "央视财经"
-  },
-  {
-    "title": "强烈谴责！中方敦促美方立即停止",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E8%B4%A2%E7%BB%8F+%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%EF%BC%81%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2",
     "type": "微信公众号",
     "source": "央视财经"
   },
@@ -10602,6 +10374,18 @@ window.NEWSFLOW_NEWS = [
     "source": "新京报书评周刊"
   },
   {
+    "title": "哈瓦那遭袭后，最新画面",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E5%8D%8E%E7%BD%91+%E5%93%88%E7%93%A6%E9%82%A3%E9%81%AD%E8%A2%AD%E5%90%8E%EF%BC%8C%E6%9C%80%E6%96%B0%E7%94%BB%E9%9D%A2",
+    "type": "微信公众号",
+    "source": "新华网"
+  },
+  {
+    "title": "一夜过去，美国对古巴军事打击最新动态→",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E5%8D%8E%E7%BD%91+%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB%E6%9C%80%E6%96%B0%E5%8A%A8%E6%80%81%E2%86%92",
+    "type": "微信公众号",
+    "source": "新华网"
+  },
+  {
     "title": "古巴宣布与美国断交",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E5%8D%8E%E7%BD%91+%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
     "type": "微信公众号",
@@ -10620,16 +10404,16 @@ window.NEWSFLOW_NEWS = [
     "source": "新华网"
   },
   {
-    "title": "哈尔滨大雪人，还有这些“兄弟姐妹”",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E5%8D%8E%E7%BD%91+%E5%93%88%E5%B0%94%E6%BB%A8%E5%A4%A7%E9%9B%AA%E4%BA%BA%EF%BC%8C%E8%BF%98%E6%9C%89%E8%BF%99%E4%BA%9B%E2%80%9C%E5%85%84%E5%BC%9F%E5%A7%90%E5%A6%B9%E2%80%9D",
+    "title": "突发，Claude被全网抵制！暗藏扫描器监控用户，Anthropic承认了",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E6%99%BA%E5%85%83+%E7%AA%81%E5%8F%91%EF%BC%8CClaude%E8%A2%AB%E5%85%A8%E7%BD%91%E6%8A%B5%E5%88%B6%EF%BC%81%E6%9A%97%E8%97%8F%E6%89%AB%E6%8F%8F%E5%99%A8%E7%9B%91%E6%8E%A7%E7%94%A8%E6%88%B7%EF%BC%8CAnthropic%E6%89%BF%E8%AE%A4%E4%BA%86",
     "type": "微信公众号",
-    "source": "新华网"
+    "source": "新智元"
   },
   {
-    "title": "中方敦促美方立即停止对古巴的军事行动！",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E5%8D%8E%E7%BD%91+%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%EF%BC%81",
+    "title": "OpenAI又整新活儿！用iPhone手搓App，苹果防线崩塌？",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E6%99%BA%E5%85%83+OpenAI%E5%8F%88%E6%95%B4%E6%96%B0%E6%B4%BB%E5%84%BF%EF%BC%81%E7%94%A8iPhone%E6%89%8B%E6%90%93App%EF%BC%8C%E8%8B%B9%E6%9E%9C%E9%98%B2%E7%BA%BF%E5%B4%A9%E5%A1%8C%EF%BC%9F",
     "type": "微信公众号",
-    "source": "新华网"
+    "source": "新智元"
   },
   {
     "title": "Claude查电脑153次，工程师承认：抓倒卖账号的测试已关",
@@ -10646,18 +10430,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "Opus 5.6写代码做出雨夜赛车片，11小时没用视频模型",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E6%99%BA%E5%85%83+Opus%205.6%E5%86%99%E4%BB%A3%E7%A0%81%E5%81%9A%E5%87%BA%E9%9B%A8%E5%A4%9C%E8%B5%9B%E8%BD%A6%E7%89%87%EF%BC%8C11%E5%B0%8F%E6%97%B6%E6%B2%A1%E7%94%A8%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B",
-    "type": "微信公众号",
-    "source": "新智元"
-  },
-  {
-    "title": "VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E6%99%BA%E5%85%83+VLA%E4%B8%80%E7%9B%B4%E5%9C%A8%E7%BB%95%E5%BC%AF%E8%B7%AF%EF%BC%81%E5%85%B7%E8%BA%AB%E5%AD%A6%E4%B9%A0%E6%96%B0%E8%8C%83%E5%BC%8FRoLT%EF%BC%9A%E6%A0%87%E5%87%86VLM%2B%E6%9E%81%E7%AE%80%E8%AE%BE%E8%AE%A1%E5%B0%B1%E5%A4%9F%E4%BA%86",
-    "type": "微信公众号",
-    "source": "新智元"
-  },
-  {
-    "title": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E6%99%BA%E5%85%83+%E4%B8%AD%E5%9B%BDAI%E8%A2%AB%E7%BE%8E%E5%9B%BD%E6%A6%9C%E5%9D%91%E6%83%A8%EF%BC%81%E6%8D%A2%E5%BC%A0%E4%B8%AD%E5%9B%BD%E8%80%83%E5%8D%B7%EF%BC%8C14%E4%B8%87%E5%B8%A7%E7%BA%A7%E9%93%81%E8%AF%81%E8%AE%A9%E5%AE%83%E7%8E%B0%E5%8E%9F%E5%BD%A2",
     "type": "微信公众号",
     "source": "新智元"
   },
@@ -10872,34 +10644,52 @@ window.NEWSFLOW_NEWS = [
     "source": "洞见"
   },
   {
-    "title": "特朗普：军事行动的目标已达成，古巴若采取报复行动，将遭到前所未见的“毁灭性”打击",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E7%9B%AE%E6%A0%87%E5%B7%B2%E8%BE%BE%E6%88%90%EF%BC%8C%E5%8F%A4%E5%B7%B4%E8%8B%A5%E9%87%87%E5%8F%96%E6%8A%A5%E5%A4%8D%E8%A1%8C%E5%8A%A8%EF%BC%8C%E5%B0%86%E9%81%AD%E5%88%B0%E5%89%8D%E6%89%80%E6%9C%AA%E8%A7%81%E7%9A%84%E2%80%9C%E6%AF%81%E7%81%AD%E6%80%A7%E2%80%9D%E6%89%93%E5%87%BB",
+    "title": "澎湃回声2026｜非法“地西泮”钓饵报道后：案件至审查起诉阶段，电商基本实现禁售",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E6%BE%8E%E6%B9%83%E5%9B%9E%E5%A3%B02026%EF%BD%9C%E9%9D%9E%E6%B3%95%E2%80%9C%E5%9C%B0%E8%A5%BF%E6%B3%AE%E2%80%9D%E9%92%93%E9%A5%B5%E6%8A%A5%E9%81%93%E5%90%8E%EF%BC%9A%E6%A1%88%E4%BB%B6%E8%87%B3%E5%AE%A1%E6%9F%A5%E8%B5%B7%E8%AF%89%E9%98%B6%E6%AE%B5%EF%BC%8C%E7%94%B5%E5%95%86%E5%9F%BA%E6%9C%AC%E5%AE%9E%E7%8E%B0%E7%A6%81%E5%94%AE",
     "type": "微信公众号",
     "source": "澎湃新闻"
   },
   {
-    "title": "古特雷斯谴责美国",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD",
+    "title": "人民日报：个别年轻干部热衷自我设计，一旦设计落空，心态就失衡，觉得组织亏待了自己，滋生“自我补偿”心理，甚至坠入腐化堕落的深渊",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E4%B8%AA%E5%88%AB%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E7%83%AD%E8%A1%B7%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1%EF%BC%8C%E4%B8%80%E6%97%A6%E8%AE%BE%E8%AE%A1%E8%90%BD%E7%A9%BA%EF%BC%8C%E5%BF%83%E6%80%81%E5%B0%B1%E5%A4%B1%E8%A1%A1%EF%BC%8C%E8%A7%89%E5%BE%97%E7%BB%84%E7%BB%87%E4%BA%8F%E5%BE%85%E4%BA%86%E8%87%AA%E5%B7%B1%EF%BC%8C%E6%BB%8B%E7%94%9F%E2%80%9C%E8%87%AA%E6%88%91%E8%A1%A5%E5%81%BF%E2%80%9D%E5%BF%83%E7%90%86%EF%BC%8C%E7%94%9A%E8%87%B3%E5%9D%A0%E5%85%A5%E8%85%90%E5%8C%96%E5%A0%95%E8%90%BD%E7%9A%84%E6%B7%B1%E6%B8%8A",
     "type": "微信公众号",
     "source": "澎湃新闻"
   },
   {
-    "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E5%8A%9E%E5%85%AC%E5%8E%85%E5%8D%B0%E5%8F%91%E3%80%8A%E5%9B%BD%E5%AE%B6%E5%93%B2%E5%AD%A6%E7%A4%BE%E4%BC%9A%E7%A7%91%E5%AD%A6%E5%8F%91%E5%B1%95%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E8%A7%84%E5%88%92%E3%80%8B",
+    "title": "没有生命支撑的表达，只是一种拟态",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E6%B2%A1%E6%9C%89%E7%94%9F%E5%91%BD%E6%94%AF%E6%92%91%E7%9A%84%E8%A1%A8%E8%BE%BE%EF%BC%8C%E5%8F%AA%E6%98%AF%E4%B8%80%E7%A7%8D%E6%8B%9F%E6%80%81",
     "type": "微信公众号",
     "source": "澎湃新闻"
   },
   {
-    "title": "十四届全国人大常委会第二十六次会议在京举行，审议国有资产法草案、刑事诉讼法修正草案等，赵乐际主持",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E5%B8%B8%E5%A7%94%E4%BC%9A%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AD%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%9C%A8%E4%BA%AC%E4%B8%BE%E8%A1%8C%EF%BC%8C%E5%AE%A1%E8%AE%AE%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E6%B3%95%E8%8D%89%E6%A1%88%E3%80%81%E5%88%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E6%B3%95%E4%BF%AE%E6%AD%A3%E8%8D%89%E6%A1%88%E7%AD%89%EF%BC%8C%E8%B5%B5%E4%B9%90%E9%99%85%E4%B8%BB%E6%8C%81",
+    "title": "应中俄要求，联合国安理会将召开紧急会议",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%EF%BC%8C%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E5%B0%86%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
     "type": "微信公众号",
     "source": "澎湃新闻"
   },
   {
-    "title": "34岁中学教师坠楼身亡，官方通报",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+34%E5%B2%81%E4%B8%AD%E5%AD%A6%E6%95%99%E5%B8%88%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5",
+    "title": "古巴领导人游行抗议美国袭击",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB+%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%B8%B8%E8%A1%8C%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB",
     "type": "微信公众号",
     "source": "澎湃新闻"
+  },
+  {
+    "title": "美国发信想直接谈判，还留了WhatsApp号码？伊朗：这是为再次采取军事行动做铺垫",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E7%BE%8E%E5%9B%BD%E5%8F%91%E4%BF%A1%E6%83%B3%E7%9B%B4%E6%8E%A5%E8%B0%88%E5%88%A4%EF%BC%8C%E8%BF%98%E7%95%99%E4%BA%86WhatsApp%E5%8F%B7%E7%A0%81%EF%BC%9F%E4%BC%8A%E6%9C%97%EF%BC%9A%E8%BF%99%E6%98%AF%E4%B8%BA%E5%86%8D%E6%AC%A1%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E5%81%9A%E9%93%BA%E5%9E%AB",
+    "type": "微信公众号",
+    "source": "环球时报"
+  },
+  {
+    "title": "男子户籍显示“已死亡”，人却坐在派出所，民警查证后发现：家人也以为他早就不在了；结局泪奔……",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E7%94%B7%E5%AD%90%E6%88%B7%E7%B1%8D%E6%98%BE%E7%A4%BA%E2%80%9C%E5%B7%B2%E6%AD%BB%E4%BA%A1%E2%80%9D%EF%BC%8C%E4%BA%BA%E5%8D%B4%E5%9D%90%E5%9C%A8%E6%B4%BE%E5%87%BA%E6%89%80%EF%BC%8C%E6%B0%91%E8%AD%A6%E6%9F%A5%E8%AF%81%E5%90%8E%E5%8F%91%E7%8E%B0%EF%BC%9A%E5%AE%B6%E4%BA%BA%E4%B9%9F%E4%BB%A5%E4%B8%BA%E4%BB%96%E6%97%A9%E5%B0%B1%E4%B8%8D%E5%9C%A8%E4%BA%86%EF%BC%9B%E7%BB%93%E5%B1%80%E6%B3%AA%E5%A5%94%E2%80%A6%E2%80%A6",
+    "type": "微信公众号",
+    "source": "环球时报"
+  },
+  {
+    "title": "美方公布对古军事行动细节：F-35战机投下32枚精确制导炸弹，特朗普在佛罗里达州海湖庄园指挥；古巴国家主席发声！",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E7%BE%8E%E6%96%B9%E5%85%AC%E5%B8%83%E5%AF%B9%E5%8F%A4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%BB%86%E8%8A%82%EF%BC%9AF-35%E6%88%98%E6%9C%BA%E6%8A%95%E4%B8%8B32%E6%9E%9A%E7%B2%BE%E7%A1%AE%E5%88%B6%E5%AF%BC%E7%82%B8%E5%BC%B9%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E5%9C%A8%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E6%8C%87%E6%8C%A5%EF%BC%9B%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E5%8F%91%E5%A3%B0%EF%BC%81",
+    "type": "微信公众号",
+    "source": "环球时报"
   },
   {
     "title": "连白宫顾问都看不下去了！手握多代模型秘而不宣、智能体出现欺骗行为，萨克斯警告：Anthropic是目前风险最高的超级智能公司",
@@ -10910,24 +10700,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "从酷暑熬到寒冬，日本数百名地震灾民仍无家可归",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E4%BB%8E%E9%85%B7%E6%9A%91%E7%86%AC%E5%88%B0%E5%AF%92%E5%86%AC%EF%BC%8C%E6%97%A5%E6%9C%AC%E6%95%B0%E7%99%BE%E5%90%8D%E5%9C%B0%E9%9C%87%E7%81%BE%E6%B0%91%E4%BB%8D%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92",
-    "type": "微信公众号",
-    "source": "环球时报"
-  },
-  {
-    "title": "这部芯片恶法，打压的是美国的未来",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E8%BF%99%E9%83%A8%E8%8A%AF%E7%89%87%E6%81%B6%E6%B3%95%EF%BC%8C%E6%89%93%E5%8E%8B%E7%9A%84%E6%98%AF%E7%BE%8E%E5%9B%BD%E7%9A%84%E6%9C%AA%E6%9D%A5",
-    "type": "微信公众号",
-    "source": "环球时报"
-  },
-  {
-    "title": "美媒为中国电动汽车点赞，有人破防，网友：应把中美车企的车辆并排放在美国销售展厅，让消费者自己决定买哪个",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E7%BE%8E%E5%AA%92%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E7%82%B9%E8%B5%9E%EF%BC%8C%E6%9C%89%E4%BA%BA%E7%A0%B4%E9%98%B2%EF%BC%8C%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%BA%94%E6%8A%8A%E4%B8%AD%E7%BE%8E%E8%BD%A6%E4%BC%81%E7%9A%84%E8%BD%A6%E8%BE%86%E5%B9%B6%E6%8E%92%E6%94%BE%E5%9C%A8%E7%BE%8E%E5%9B%BD%E9%94%80%E5%94%AE%E5%B1%95%E5%8E%85%EF%BC%8C%E8%AE%A9%E6%B6%88%E8%B4%B9%E8%80%85%E8%87%AA%E5%B7%B1%E5%86%B3%E5%AE%9A%E4%B9%B0%E5%93%AA%E4%B8%AA",
-    "type": "微信公众号",
-    "source": "环球时报"
-  },
-  {
-    "title": "这些“火星文”在拼出一个更完整的中国",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E8%BF%99%E4%BA%9B%E2%80%9C%E7%81%AB%E6%98%9F%E6%96%87%E2%80%9D%E5%9C%A8%E6%8B%BC%E5%87%BA%E4%B8%80%E4%B8%AA%E6%9B%B4%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%AD%E5%9B%BD",
     "type": "微信公众号",
     "source": "环球时报"
   },
@@ -10992,32 +10764,32 @@ window.NEWSFLOW_NEWS = [
     "source": "理想岛"
   },
   {
-    "title": "计时车“趴窝”？海口马拉松致歉",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E8%AE%A1%E6%97%B6%E8%BD%A6%E2%80%9C%E8%B6%B4%E7%AA%9D%E2%80%9D%EF%BC%9F%E6%B5%B7%E5%8F%A3%E9%A9%AC%E6%8B%89%E6%9D%BE%E8%87%B4%E6%AD%89",
+    "title": "特朗普：美联储是美国最大的敌人",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%AF%E7%BE%8E%E5%9B%BD%E6%9C%80%E5%A4%A7%E7%9A%84%E6%95%8C%E4%BA%BA",
     "type": "微信公众号",
     "source": "界面"
   },
   {
-    "title": "“土崖扔妻案”一审宣判，丈夫张某被判死刑",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E2%80%9C%E5%9C%9F%E5%B4%96%E6%89%94%E5%A6%BB%E6%A1%88%E2%80%9D%E4%B8%80%E5%AE%A1%E5%AE%A3%E5%88%A4%EF%BC%8C%E4%B8%88%E5%A4%AB%E5%BC%A0%E6%9F%90%E8%A2%AB%E5%88%A4%E6%AD%BB%E5%88%91",
+    "title": "理想汽车拟向李想授出1.03亿股购股权",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%E6%8B%9F%E5%90%91%E6%9D%8E%E6%83%B3%E6%8E%88%E5%87%BA1.03%E4%BA%BF%E8%82%A1%E8%B4%AD%E8%82%A1%E6%9D%83",
     "type": "微信公众号",
     "source": "界面"
   },
   {
-    "title": "美股芯片股，集体下跌",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E7%BE%8E%E8%82%A1%E8%8A%AF%E7%89%87%E8%82%A1%EF%BC%8C%E9%9B%86%E4%BD%93%E4%B8%8B%E8%B7%8C",
+    "title": "美国国防部将长鑫存储移出“中国军方企业”名单",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E7%BE%8E%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%83%A8%E5%B0%86%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%E7%A7%BB%E5%87%BA%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E4%BC%81%E4%B8%9A%E2%80%9D%E5%90%8D%E5%8D%95",
     "type": "微信公众号",
     "source": "界面"
   },
   {
-    "title": "陕西吴堡某中学34岁教师坠楼身亡，官方通报",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E9%99%95%E8%A5%BF%E5%90%B4%E5%A0%A1%E6%9F%90%E4%B8%AD%E5%AD%A634%E5%B2%81%E6%95%99%E5%B8%88%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5",
+    "title": "OpenAI、Anthropic遭前员工指控：为赶发新模型降低安全标准",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+OpenAI%E3%80%81Anthropic%E9%81%AD%E5%89%8D%E5%91%98%E5%B7%A5%E6%8C%87%E6%8E%A7%EF%BC%9A%E4%B8%BA%E8%B5%B6%E5%8F%91%E6%96%B0%E6%A8%A1%E5%9E%8B%E9%99%8D%E4%BD%8E%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86",
     "type": "微信公众号",
     "source": "界面"
   },
   {
-    "title": "古巴：与美国断交",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E5%8F%A4%E5%B7%B4%EF%BC%9A%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+    "title": "黄仁勋向慈善机构捐赠93.3万股英伟达股票",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%95%8C%E9%9D%A2+%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%91%E6%85%88%E5%96%84%E6%9C%BA%E6%9E%84%E6%8D%90%E8%B5%A093.3%E4%B8%87%E8%82%A1%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E7%A5%A8",
     "type": "微信公众号",
     "source": "界面"
   },
@@ -11292,6 +11064,24 @@ window.NEWSFLOW_NEWS = [
     "source": "经济观察报"
   },
   {
+    "title": "一年学费几十万的AI原生学校，怎么把孩子送进了“末日循环”？",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E4%B8%80%E5%B9%B4%E5%AD%A6%E8%B4%B9%E5%87%A0%E5%8D%81%E4%B8%87%E7%9A%84AI%E5%8E%9F%E7%94%9F%E5%AD%A6%E6%A0%A1%EF%BC%8C%E6%80%8E%E4%B9%88%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%80%81%E8%BF%9B%E4%BA%86%E2%80%9C%E6%9C%AB%E6%97%A5%E5%BE%AA%E7%8E%AF%E2%80%9D%EF%BC%9F",
+    "type": "微信公众号",
+    "source": "罗辑思维"
+  },
+  {
+    "title": "“上学太耽误学习了”的背后，家庭不该是学校的夜间分校",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E2%80%9C%E4%B8%8A%E5%AD%A6%E5%A4%AA%E8%80%BD%E8%AF%AF%E5%AD%A6%E4%B9%A0%E4%BA%86%E2%80%9D%E7%9A%84%E8%83%8C%E5%90%8E%EF%BC%8C%E5%AE%B6%E5%BA%AD%E4%B8%8D%E8%AF%A5%E6%98%AF%E5%AD%A6%E6%A0%A1%E7%9A%84%E5%A4%9C%E9%97%B4%E5%88%86%E6%A0%A1",
+    "type": "微信公众号",
+    "source": "罗辑思维"
+  },
+  {
+    "title": "2027年“时间的朋友”跨年演讲节目单揭晓",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+2027%E5%B9%B4%E2%80%9C%E6%97%B6%E9%97%B4%E7%9A%84%E6%9C%8B%E5%8F%8B%E2%80%9D%E8%B7%A8%E5%B9%B4%E6%BC%94%E8%AE%B2%E8%8A%82%E7%9B%AE%E5%8D%95%E6%8F%AD%E6%99%93",
+    "type": "微信公众号",
+    "source": "罗辑思维"
+  },
+  {
     "title": "好的教育，是一场有计划的“退出”",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E5%A5%BD%E7%9A%84%E6%95%99%E8%82%B2%EF%BC%8C%E6%98%AF%E4%B8%80%E5%9C%BA%E6%9C%89%E8%AE%A1%E5%88%92%E7%9A%84%E2%80%9C%E9%80%80%E5%87%BA%E2%80%9D",
     "type": "微信公众号",
@@ -11300,24 +11090,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "孩子的教育，最怕学校和家庭有个“时间差”",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E5%AD%A9%E5%AD%90%E7%9A%84%E6%95%99%E8%82%B2%EF%BC%8C%E6%9C%80%E6%80%95%E5%AD%A6%E6%A0%A1%E5%92%8C%E5%AE%B6%E5%BA%AD%E6%9C%89%E4%B8%AA%E2%80%9C%E6%97%B6%E9%97%B4%E5%B7%AE%E2%80%9D",
-    "type": "微信公众号",
-    "source": "罗辑思维"
-  },
-  {
-    "title": "血脂高怎么办？先分清是哪一项高",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E8%A1%80%E8%84%82%E9%AB%98%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F%E5%85%88%E5%88%86%E6%B8%85%E6%98%AF%E5%93%AA%E4%B8%80%E9%A1%B9%E9%AB%98",
-    "type": "微信公众号",
-    "source": "罗辑思维"
-  },
-  {
-    "title": "请查收来自罗振宇的一封信",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+%E8%AF%B7%E6%9F%A5%E6%94%B6%E6%9D%A5%E8%87%AA%E7%BD%97%E6%8C%AF%E5%AE%87%E7%9A%84%E4%B8%80%E5%B0%81%E4%BF%A1",
-    "type": "微信公众号",
-    "source": "罗辑思维"
-  },
-  {
-    "title": "2026，“词元”与“手搓”之间的生活",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E7%BD%97%E8%BE%91%E6%80%9D%E7%BB%B4+2026%EF%BC%8C%E2%80%9C%E8%AF%8D%E5%85%83%E2%80%9D%E4%B8%8E%E2%80%9C%E6%89%8B%E6%90%93%E2%80%9D%E4%B9%8B%E9%97%B4%E7%9A%84%E7%94%9F%E6%B4%BB",
     "type": "微信公众号",
     "source": "罗辑思维"
   },
@@ -11382,6 +11154,24 @@ window.NEWSFLOW_NEWS = [
     "source": "腾讯科技"
   },
   {
+    "title": "今年“最大”破产案诞生了",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E4%BB%8A%E5%B9%B4%E2%80%9C%E6%9C%80%E5%A4%A7%E2%80%9D%E7%A0%B4%E4%BA%A7%E6%A1%88%E8%AF%9E%E7%94%9F%E4%BA%86",
+    "type": "微信公众号",
+    "source": "虎嗅网"
+  },
+  {
+    "title": "旷视三杰和他们背后的姚班江湖",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E6%97%B7%E8%A7%86%E4%B8%89%E6%9D%B0%E5%92%8C%E4%BB%96%E4%BB%AC%E8%83%8C%E5%90%8E%E7%9A%84%E5%A7%9A%E7%8F%AD%E6%B1%9F%E6%B9%96",
+    "type": "微信公众号",
+    "source": "虎嗅网"
+  },
+  {
+    "title": "早报｜古巴宣布与美国断交；字节86人被辞退、11人涉嫌犯罪；王传福给高管立规矩：要说就夸同行；大疆3名前员工被裁定违反竞业限制",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E6%97%A9%E6%8A%A5%EF%BD%9C%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%EF%BC%9B%E5%AD%97%E8%8A%8286%E4%BA%BA%E8%A2%AB%E8%BE%9E%E9%80%80%E3%80%8111%E4%BA%BA%E6%B6%89%E5%AB%8C%E7%8A%AF%E7%BD%AA%EF%BC%9B%E7%8E%8B%E4%BC%A0%E7%A6%8F%E7%BB%99%E9%AB%98%E7%AE%A1%E7%AB%8B%E8%A7%84%E7%9F%A9%EF%BC%9A%E8%A6%81%E8%AF%B4%E5%B0%B1%E5%A4%B8%E5%90%8C%E8%A1%8C%EF%BC%9B%E5%A4%A7%E7%96%863%E5%90%8D%E5%89%8D%E5%91%98%E5%B7%A5%E8%A2%AB%E8%A3%81%E5%AE%9A%E8%BF%9D%E5%8F%8D%E7%AB%9E%E4%B8%9A%E9%99%90%E5%88%B6",
+    "type": "微信公众号",
+    "source": "虎嗅网"
+  },
+  {
     "title": "在小县城，该怎么开一人公司？",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E5%9C%A8%E5%B0%8F%E5%8E%BF%E5%9F%8E%EF%BC%8C%E8%AF%A5%E6%80%8E%E4%B9%88%E5%BC%80%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%9F",
     "type": "微信公众号",
@@ -11390,24 +11180,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "我跑医院上门卸甲：180元一次，卖的不是手艺，是救急",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E6%88%91%E8%B7%91%E5%8C%BB%E9%99%A2%E4%B8%8A%E9%97%A8%E5%8D%B8%E7%94%B2%EF%BC%9A180%E5%85%83%E4%B8%80%E6%AC%A1%EF%BC%8C%E5%8D%96%E7%9A%84%E4%B8%8D%E6%98%AF%E6%89%8B%E8%89%BA%EF%BC%8C%E6%98%AF%E6%95%91%E6%80%A5",
-    "type": "微信公众号",
-    "source": "虎嗅网"
-  },
-  {
-    "title": "美国炸古巴，新的黑天鹅来了",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E7%BE%8E%E5%9B%BD%E7%82%B8%E5%8F%A4%E5%B7%B4%EF%BC%8C%E6%96%B0%E7%9A%84%E9%BB%91%E5%A4%A9%E9%B9%85%E6%9D%A5%E4%BA%86",
-    "type": "微信公众号",
-    "source": "虎嗅网"
-  },
-  {
-    "title": "具身大模型还有戏唱吗？",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E5%85%B7%E8%BA%AB%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%BF%98%E6%9C%89%E6%88%8F%E5%94%B1%E5%90%97%EF%BC%9F",
-    "type": "微信公众号",
-    "source": "虎嗅网"
-  },
-  {
-    "title": "女儿亏31亿，父亲接手自救，要做“服装界胖东来”",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E5%A5%B3%E5%84%BF%E4%BA%8F31%E4%BA%BF%EF%BC%8C%E7%88%B6%E4%BA%B2%E6%8E%A5%E6%89%8B%E8%87%AA%E6%95%91%EF%BC%8C%E8%A6%81%E5%81%9A%E2%80%9C%E6%9C%8D%E8%A3%85%E7%95%8C%E8%83%96%E4%B8%9C%E6%9D%A5%E2%80%9D",
     "type": "微信公众号",
     "source": "虎嗅网"
   },
@@ -11592,6 +11364,24 @@ window.NEWSFLOW_NEWS = [
     "source": "连岳"
   },
   {
+    "title": "人工智能立法，已经是一场全球竞速",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%AB%8B%E6%B3%95%EF%BC%8C%E5%B7%B2%E7%BB%8F%E6%98%AF%E4%B8%80%E5%9C%BA%E5%85%A8%E7%90%83%E7%AB%9E%E9%80%9F",
+    "type": "微信公众号",
+    "source": "长安街知事"
+  },
+  {
+    "title": "特朗普称将不会签署芯片出口管制法案、“相关措施可能导致台海军事冲突”，并将台湾称作中国的一部分，中方回应",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E4%B8%8D%E4%BC%9A%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E3%80%81%E2%80%9C%E7%9B%B8%E5%85%B3%E6%8E%AA%E6%96%BD%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E5%8F%B0%E6%B5%B7%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81%E2%80%9D%EF%BC%8C%E5%B9%B6%E5%B0%86%E5%8F%B0%E6%B9%BE%E7%A7%B0%E4%BD%9C%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94",
+    "type": "微信公众号",
+    "source": "长安街知事"
+  },
+  {
+    "title": "海口市委集中观看央视报道：要深刻反思，严肃追责问责深挖彻查，对违纪违法问题一查到底",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E6%B5%B7%E5%8F%A3%E5%B8%82%E5%A7%94%E9%9B%86%E4%B8%AD%E8%A7%82%E7%9C%8B%E5%A4%AE%E8%A7%86%E6%8A%A5%E9%81%93%EF%BC%9A%E8%A6%81%E6%B7%B1%E5%88%BB%E5%8F%8D%E6%80%9D%EF%BC%8C%E4%B8%A5%E8%82%83%E8%BF%BD%E8%B4%A3%E9%97%AE%E8%B4%A3%E6%B7%B1%E6%8C%96%E5%BD%BB%E6%9F%A5%EF%BC%8C%E5%AF%B9%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E9%97%AE%E9%A2%98%E4%B8%80%E6%9F%A5%E5%88%B0%E5%BA%95",
+    "type": "微信公众号",
+    "source": "长安街知事"
+  },
+  {
     "title": "陕西吴堡县通报“34岁中学教师坠楼身亡”",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E9%99%95%E8%A5%BF%E5%90%B4%E5%A0%A1%E5%8E%BF%E9%80%9A%E6%8A%A5%E2%80%9C34%E5%B2%81%E4%B8%AD%E5%AD%A6%E6%95%99%E5%B8%88%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%E2%80%9D",
     "type": "微信公众号",
@@ -11600,24 +11390,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "检查组还没到，消息却先到了！必须查清楚谁在“打掩护”",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E6%A3%80%E6%9F%A5%E7%BB%84%E8%BF%98%E6%B2%A1%E5%88%B0%EF%BC%8C%E6%B6%88%E6%81%AF%E5%8D%B4%E5%85%88%E5%88%B0%E4%BA%86%EF%BC%81%E5%BF%85%E9%A1%BB%E6%9F%A5%E6%B8%85%E6%A5%9A%E8%B0%81%E5%9C%A8%E2%80%9C%E6%89%93%E6%8E%A9%E6%8A%A4%E2%80%9D",
-    "type": "微信公众号",
-    "source": "长安街知事"
-  },
-  {
-    "title": "古巴外长：革命领袖和国家主席均在古巴，必要时不惜牺牲生命",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E5%8F%A4%E5%B7%B4%E5%A4%96%E9%95%BF%EF%BC%9A%E9%9D%A9%E5%91%BD%E9%A2%86%E8%A2%96%E5%92%8C%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E5%9D%87%E5%9C%A8%E5%8F%A4%E5%B7%B4%EF%BC%8C%E5%BF%85%E8%A6%81%E6%97%B6%E4%B8%8D%E6%83%9C%E7%89%BA%E7%89%B2%E7%94%9F%E5%91%BD",
-    "type": "微信公众号",
-    "source": "长安街知事"
-  },
-  {
-    "title": "特朗普最新表态：军事行动的目标已达成，古巴若采取报复行动，将遭到前所未见的“毁灭性”打击",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81%EF%BC%9A%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E7%9B%AE%E6%A0%87%E5%B7%B2%E8%BE%BE%E6%88%90%EF%BC%8C%E5%8F%A4%E5%B7%B4%E8%8B%A5%E9%87%87%E5%8F%96%E6%8A%A5%E5%A4%8D%E8%A1%8C%E5%8A%A8%EF%BC%8C%E5%B0%86%E9%81%AD%E5%88%B0%E5%89%8D%E6%89%80%E6%9C%AA%E8%A7%81%E7%9A%84%E2%80%9C%E6%AF%81%E7%81%AD%E6%80%A7%E2%80%9D%E6%89%93%E5%87%BB",
-    "type": "微信公众号",
-    "source": "长安街知事"
-  },
-  {
-    "title": "古巴否认与美国进行任何谈判",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%95%BF%E5%AE%89%E8%A1%97%E7%9F%A5%E4%BA%8B+%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4",
     "type": "微信公众号",
     "source": "长安街知事"
   },
@@ -11712,6 +11484,24 @@ window.NEWSFLOW_NEWS = [
     "source": "饭统戴老板"
   },
   {
+    "title": "对不起，中年发福真不关代谢什么事",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E5%AF%B9%E4%B8%8D%E8%B5%B7%EF%BC%8C%E4%B8%AD%E5%B9%B4%E5%8F%91%E7%A6%8F%E7%9C%9F%E4%B8%8D%E5%85%B3%E4%BB%A3%E8%B0%A2%E4%BB%80%E4%B9%88%E4%BA%8B",
+    "type": "微信公众号",
+    "source": "香港凤凰周刊"
+  },
+  {
+    "title": "“2026最后几天，我把「元旦隐形家务」丢给豆包”",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E2%80%9C2026%E6%9C%80%E5%90%8E%E5%87%A0%E5%A4%A9%EF%BC%8C%E6%88%91%E6%8A%8A%E3%80%8C%E5%85%83%E6%97%A6%E9%9A%90%E5%BD%A2%E5%AE%B6%E5%8A%A1%E3%80%8D%E4%B8%A2%E7%BB%99%E8%B1%86%E5%8C%85%E2%80%9D",
+    "type": "微信公众号",
+    "source": "香港凤凰周刊"
+  },
+  {
+    "title": "2026第一网红小生意，两月赚了上千万",
+    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+2026%E7%AC%AC%E4%B8%80%E7%BD%91%E7%BA%A2%E5%B0%8F%E7%94%9F%E6%84%8F%EF%BC%8C%E4%B8%A4%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87",
+    "type": "微信公众号",
+    "source": "香港凤凰周刊"
+  },
+  {
     "title": "「贷款上班」的年轻人，困在「管培」里",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E3%80%8C%E8%B4%B7%E6%AC%BE%E4%B8%8A%E7%8F%AD%E3%80%8D%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%EF%BC%8C%E5%9B%B0%E5%9C%A8%E3%80%8C%E7%AE%A1%E5%9F%B9%E3%80%8D%E9%87%8C",
     "type": "微信公众号",
@@ -11720,24 +11510,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "四十年后，中国家庭为什么又把信任票投给了大众？",
     "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E5%9B%9B%E5%8D%81%E5%B9%B4%E5%90%8E%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%AE%B6%E5%BA%AD%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%88%E6%8A%8A%E4%BF%A1%E4%BB%BB%E7%A5%A8%E6%8A%95%E7%BB%99%E4%BA%86%E5%A4%A7%E4%BC%97%EF%BC%9F",
-    "type": "微信公众号",
-    "source": "香港凤凰周刊"
-  },
-  {
-    "title": "年薪百万，大模型公司开始雇人省钱",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E5%B9%B4%E8%96%AA%E7%99%BE%E4%B8%87%EF%BC%8C%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%85%AC%E5%8F%B8%E5%BC%80%E5%A7%8B%E9%9B%87%E4%BA%BA%E7%9C%81%E9%92%B1",
-    "type": "微信公众号",
-    "source": "香港凤凰周刊"
-  },
-  {
-    "title": "向海图强，盐城做活了“海”文章",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E5%90%91%E6%B5%B7%E5%9B%BE%E5%BC%BA%EF%BC%8C%E7%9B%90%E5%9F%8E%E5%81%9A%E6%B4%BB%E4%BA%86%E2%80%9C%E6%B5%B7%E2%80%9D%E6%96%87%E7%AB%A0",
-    "type": "微信公众号",
-    "source": "香港凤凰周刊"
-  },
-  {
-    "title": "小林制药风波两年后，近七成患者肾功能难恢复",
-    "url": "http://weixin.sogou.com/weixin?type=2&query=%E9%A6%99%E6%B8%AF%E5%87%A4%E5%87%B0%E5%91%A8%E5%88%8A+%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E9%A3%8E%E6%B3%A2%E4%B8%A4%E5%B9%B4%E5%90%8E%EF%BC%8C%E8%BF%91%E4%B8%83%E6%88%90%E6%82%A3%E8%80%85%E8%82%BE%E5%8A%9F%E8%83%BD%E9%9A%BE%E6%81%A2%E5%A4%8D",
     "type": "微信公众号",
     "source": "香港凤凰周刊"
   },
@@ -11838,32 +11610,32 @@ window.NEWSFLOW_NEWS = [
     "source": "韩寒·一个"
   },
   {
-    "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
-    "url": "http://cn.chinadaily.com.cn/a/202612/28/WS6b325912e4b0e14252fd3c11.html",
+    "title": "加快动能转换，推动经济转型发展",
+    "url": "http://china.chinadaily.com.cn/a/202612/29/WS6b3319f5e4b0e14252fd3cb5.html",
     "type": "新闻",
     "source": "中国日报"
   },
   {
-    "title": "我将无我 不负人民",
-    "url": "http://cn.chinadaily.com.cn/a/202612/28/WS6b325913e4b0e14252fd3c13.html",
+    "title": "年终报道丨漫“说”2026 新规护航美好生活",
+    "url": "http://china.chinadaily.com.cn/a/202612/29/WS6b3319dae4b0e14252fd3ca8.html",
     "type": "新闻",
     "source": "中国日报"
   },
   {
-    "title": "近观2026｜元首外交引领双向奔赴",
-    "url": "http://cn.chinadaily.com.cn/a/202612/28/WS6b325914e4b0e14252fd3c15.html",
+    "title": "2030年达22% 提升全民科学素质实施方案来了",
+    "url": "http://china.chinadaily.com.cn/a/202612/29/WS6b3319dee4b0e14252fd3caa.html",
     "type": "新闻",
     "source": "中国日报"
   },
   {
-    "title": "“产业出题、科技答题” 开局之年总书记指引这条融合之路",
-    "url": "http://cn.chinadaily.com.cn/a/202612/28/WS6b320752e4b0e14252fd39bd.html",
+    "title": "这一年，他们把日子过得滚烫",
+    "url": "http://china.chinadaily.com.cn/a/202612/29/WS6b3319e0e4b0e14252fd3cac.html",
     "type": "新闻",
     "source": "中国日报"
   },
   {
-    "title": "拾光纪·2026年，习近平主席提出三道“必答题”",
-    "url": "http://cn.chinadaily.com.cn/a/202612/28/WS6b32074ee4b0e14252fd39ba.html",
+    "title": "“坚持以上率下”的科学内涵与价值意义",
+    "url": "http://china.chinadaily.com.cn/a/202612/29/WS6b3319e0e4b0e14252fd3cae.html",
     "type": "新闻",
     "source": "中国日报"
   },
@@ -12186,6 +11958,12 @@ window.NEWSFLOW_NEWS = [
     "source": "土木坛子"
   },
   {
+    "title": "我从来没看完过罗振宇的跨年演讲",
+    "url": "http://weiwuhui.com/11149.html",
+    "type": "独立博客",
+    "source": "扯氮集--上海魏武挥的Blog"
+  },
+  {
     "title": "毁书这件事有多可怕？",
     "url": "http://weiwuhui.com/11147.html",
     "type": "独立博客",
@@ -12236,12 +12014,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "周末 叽歪几句本号的写作",
     "url": "http://weiwuhui.com/11109.html",
-    "type": "独立博客",
-    "source": "扯氮集--上海魏武挥的Blog"
-  },
-  {
-    "title": "美国最近火了一个AI，一条全新的反AGI的技术路线",
-    "url": "http://weiwuhui.com/11107.html",
     "type": "独立博客",
     "source": "扯氮集--上海魏武挥的Blog"
   },
@@ -13122,6 +12894,12 @@ window.NEWSFLOW_NEWS = [
     "source": "喷嚏网-铂程斋"
   },
   {
+    "title": "着力线下体验、开启新品“金品季”，2027 麦当劳粉丝大会带来了这些新信息",
+    "url": "http://www.toodaylab.com/84350",
+    "type": "生活",
+    "source": "理想生活实验室"
+  },
+  {
     "title": "如果你喜欢看天看云，那么这本《如何观赏一朵云》应该放在窗边 #每周一书",
     "url": "http://www.toodaylab.com/84345",
     "type": "生活",
@@ -13236,18 +13014,6 @@ window.NEWSFLOW_NEWS = [
     "source": "理想生活实验室"
   },
   {
-    "title": "《咬文嚼字》发布 2026 年“十大流行语”，日本和新加坡都揭晓了年度汉字",
-    "url": "http://www.toodaylab.com/84329",
-    "type": "生活",
-    "source": "理想生活实验室"
-  },
-  {
-    "title": "维基百科2026年12月19日优良条目",
-    "url": "https://zh.wikipedia.org/wiki/Special:FeedItem/good/20261219000000/zh",
-    "type": "生活",
-    "source": "维基百科优良条目供稿"
-  },
-  {
     "title": "维基百科2026年12月20日优良条目",
     "url": "https://zh.wikipedia.org/wiki/Special:FeedItem/good/20261220000000/zh",
     "type": "生活",
@@ -13302,6 +13068,24 @@ window.NEWSFLOW_NEWS = [
     "source": "维基百科优良条目供稿"
   },
   {
+    "title": "维基百科2026年12月29日优良条目",
+    "url": "https://zh.wikipedia.org/wiki/Special:FeedItem/good/20261229000000/zh",
+    "type": "生活",
+    "source": "维基百科优良条目供稿"
+  },
+  {
+    "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+    "url": "https://sspai.com/post/120982",
+    "type": "精选",
+    "source": "少数派"
+  },
+  {
+    "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+    "url": "https://sspai.com/post/121835",
+    "type": "精选",
+    "source": "少数派"
+  },
+  {
     "title": "派评 | 近期值得关注的 App",
     "url": "https://sspai.com/post/121804",
     "type": "精选",
@@ -13346,18 +13130,6 @@ window.NEWSFLOW_NEWS = [
   {
     "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
     "url": "https://sspai.com/post/121353",
-    "type": "精选",
-    "source": "少数派"
-  },
-  {
-    "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-    "url": "https://sspai.com/post/119962",
-    "type": "精选",
-    "source": "少数派"
-  },
-  {
-    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-    "url": "https://sspai.com/post/121513",
     "type": "精选",
     "source": "少数派"
   },
@@ -14292,32 +14064,32 @@ window.NEWSFLOW_NEWS = [
     "source": "小众软件"
   },
   {
-    "title": "国产旗舰顶梁柱！华为Pura X View销量逼近160万台：单周再增近10万台",
-    "url": "https://news.mydrivers.com/1/1176/1176618.htm",
+    "title": "华为全新大型SUV外观专利曝光！门把手看着眼熟：或为尊界首款旗舰SUV",
+    "url": "https://news.mydrivers.com/1/1176/1176726.htm",
     "type": "软硬件、App",
     "source": "驱动之家新闻"
   },
   {
-    "title": "顶流代言！华为nova 17三剑齐发：8GB内存起步 最高12GB+1TB",
-    "url": "https://news.mydrivers.com/1/1176/1176617.htm",
+    "title": "太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神",
+    "url": "https://news.mydrivers.com/1/1176/1176725.htm",
     "type": "软硬件、App",
     "source": "驱动之家新闻"
   },
   {
-    "title": "厄尔尼诺影响全球产量！山姆开心果宣布涨价：每30天限购1件",
-    "url": "https://news.mydrivers.com/1/1176/1176616.htm",
+    "title": "下一代显卡未发驱动先行！AMD RDNA 5、英特尔新月岛GPU迎来重大进展",
+    "url": "https://news.mydrivers.com/1/1176/1176724.htm",
     "type": "软硬件、App",
     "source": "驱动之家新闻"
   },
   {
-    "title": "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本",
-    "url": "https://news.mydrivers.com/1/1176/1176615.htm",
+    "title": "国产巨无霸太提气了！摩尔线程MTT X500发布：狂塞192GB显存 单卡硬带16块4K屏",
+    "url": "https://news.mydrivers.com/1/1176/1176719.htm",
     "type": "软硬件、App",
     "source": "驱动之家新闻"
   },
   {
-    "title": "一汽解放首台固态储氢重卡下线！5MPa低压加氢 储氢量达43kg",
-    "url": "https://news.mydrivers.com/1/1176/1176614.htm",
+    "title": "时速180公里也能看清！我国车牌识别新国标发布：明年6月实施",
+    "url": "https://news.mydrivers.com/1/1176/1176718.htm",
     "type": "软硬件、App",
     "source": "驱动之家新闻"
   }
